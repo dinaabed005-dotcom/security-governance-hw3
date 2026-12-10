@@ -1,0 +1,16 @@
+tactic,distinct_techniques
+reconnaissance,0
+resource-development,0
+initial-access,1
+execution,2
+persistence,2
+privilege-escalation,3
+stealth,9
+defense-impairment,1
+credential-access,4
+discovery,1
+lateral-movement,2
+collection,2
+command-and-control,0
+exfiltration,0
+impact,1

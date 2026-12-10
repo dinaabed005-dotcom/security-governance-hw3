@@ -1,0 +1,21 @@
+digraph assurance {
+rankdir=LR;
+bgcolor="white";
+node [fontname="DejaVu Sans",shape=box,style="rounded,filled",fillcolor="#edf5fb"];
+edge [color="#728798"];
+"G1" [label="G1 \u2022 confidentiality"];
+"H20" [label="db-customers\ncustomer-pii, payment-tokens",fillcolor="#f4efe5"];
+"G1" -> "H20";
+"H20" -> "Data access review";
+"H20" -> "Sensitive read audit";
+"G2" [label="G2 \u2022 integrity"];
+"H13" [label="dc01\nad-database, password-hashes",fillcolor="#f4efe5"];
+"G2" -> "H13";
+"H13" -> "Privileged change review";
+"H13" -> "Independent audit trail";
+"G3" [label="G3 \u2022 confidentiality"];
+"H21" [label="db-finance\nledger, payroll",fillcolor="#f4efe5"];
+"G3" -> "H21";
+"H21" -> "Data access review";
+"H21" -> "Sensitive read audit";
+}

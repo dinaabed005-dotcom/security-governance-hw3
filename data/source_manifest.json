@@ -1,0 +1,552 @@
+{
+  "capec_sha256": "70279a2dff0cb0ad79e546adb07828335a704ad5210e047e09e986172fc9e34d",
+  "enterprise_sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+  "nvd": {
+    "CVE-2011-2523": {
+      "lastModified": "2026-06-16T23:31:30.717",
+      "sha256": "60bb754326b039b2a0e64315c24b92172c368e951224ffaaebd345c0ffc192c8",
+      "timestamp": "2026-12-10T21:37:24.121",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-78"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2012-2122": {
+      "lastModified": "2026-06-16T23:41:02.110",
+      "sha256": "d7abf5ebc96c6f0250d362c8a93d18c3eac7b039e8473f347f5981b3789a7131",
+      "timestamp": "2026-12-10T21:37:33.244",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-287"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2016-5195": {
+      "lastModified": "2026-06-17T00:48:56.647",
+      "sha256": "1550f355bf1273aef6a9dd1fb9c447b7231c1b247c593a1ee999187392ffaf24",
+      "timestamp": "2026-12-10T21:37:41.360",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-362"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-362"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2017-0144": {
+      "lastModified": "2026-08-14T05:16:53.770",
+      "sha256": "6f7635f6fa3b7f1e55830f79ec536a4edb38688408efe06dfbf574511c924193",
+      "timestamp": "2026-12-10T21:37:49.217",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "NVD-CWE-noinfo"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2017-5638": {
+      "lastModified": "2026-06-17T01:20:54.013",
+      "sha256": "60b95f4fb36a023c401fbb3dae4aa4534209fabb403d925aed4fbeb86048136b",
+      "timestamp": "2026-12-10T21:37:57.431",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-755"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-755"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2017-7494": {
+      "lastModified": "2026-06-17T01:24:27.813",
+      "sha256": "068519ea3a4adba9532b0836a0f0a70ca79f4926958e9c371466f0a855e5f8d7",
+      "timestamp": "2026-12-10T21:38:06.347",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-94"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-94"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2018-15473": {
+      "lastModified": "2026-06-17T01:42:35.090",
+      "sha256": "ad590ae829121dde51640076e7513ae8c3f23020dfd7982837a4565046240d52",
+      "timestamp": "2026-12-10T21:38:14.786",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-362"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-362"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2018-7600": {
+      "lastModified": "2026-06-17T02:03:25.850",
+      "sha256": "959bd7200734bb833987f6e8a701395f55bf1ec7be00c188d0314dd4f93f4e5d",
+      "timestamp": "2026-12-10T21:38:23.572",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-20"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-20"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2019-0708": {
+      "lastModified": "2026-06-17T02:08:44.017",
+      "sha256": "7d5fb008de5018f45f22cbcfb57adbb99a7748caeab8728e6b2c39c1a39a9cbd",
+      "timestamp": "2026-12-10T21:38:31.730",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-416"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-416"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2019-11510": {
+      "lastModified": "2026-06-17T02:13:04.277",
+      "sha256": "5987346c9855ac6a94e4efc2ac348620e161af50a6bd50480d3d10eca2f13421",
+      "timestamp": "2026-12-10T21:38:40.888",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-22"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-22"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2020-1472": {
+      "lastModified": "2026-06-17T03:01:29.760",
+      "sha256": "e29de7432aaa1761362f6fd3f2d8bbe3acc6ee44c1269ff74976378960dbdd9f",
+      "timestamp": "2026-12-10T21:39:07.043",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "NVD-CWE-noinfo"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2021-22205": {
+      "lastModified": "2026-08-06T05:16:35.427",
+      "sha256": "9a9e0da23f333658c31cc056fa24835985b1a18b32e8495524b0fd8144f434a1",
+      "timestamp": "2026-12-10T21:39:15.302",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-94"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-94"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2021-26855": {
+      "lastModified": "2026-08-19T19:22:24.100",
+      "sha256": "85439190a8de91355dba1c599b189461fe5e722acca7aa994486edc7829816a3",
+      "timestamp": "2026-12-10T21:39:23.199",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-918"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-918"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2021-3156": {
+      "lastModified": "2026-06-17T04:04:45.830",
+      "sha256": "90c1c3799969ebc4563ba729343ce587595ce13b902386c52b38c65f4d0ec244",
+      "timestamp": "2026-12-10T21:39:31.815",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-193"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-193"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2021-34527": {
+      "lastModified": "2026-08-10T20:15:22.807",
+      "sha256": "5e21295d007959d4f7d1b4039d5879117685da7437d892abbf6f0c5c9ed349cb",
+      "timestamp": "2026-12-10T21:39:39.961",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "NVD-CWE-noinfo"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2021-4034": {
+      "lastModified": "2026-08-15T04:17:57.927",
+      "sha256": "192b884cd0a1f621d118847edcb804cc9847caa0d640cfdbe7b47dbcbad32adb",
+      "timestamp": "2026-12-10T21:39:48.176",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-787"
+            }
+          ],
+          "source": "secalert@redhat.com",
+          "type": "Secondary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-125"
+            },
+            {
+              "lang": "en",
+              "value": "CWE-787"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2021-41773": {
+      "lastModified": "2026-06-17T04:08:53.933",
+      "sha256": "e720ed9c825c7281fcf1c3af08a9cf1f71e46642e94de85fa3067c8837567c5d",
+      "timestamp": "2026-12-10T21:39:56.883",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-22"
+            }
+          ],
+          "source": "security@apache.org",
+          "type": "Secondary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-22"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2021-43798": {
+      "lastModified": "2026-06-17T04:11:27.540",
+      "sha256": "ed312056a3681c1a9a5a23eee85d2985c8d4b9995401f75ebadfe027ddd76f82",
+      "timestamp": "2026-12-10T21:40:05.982",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-22"
+            }
+          ],
+          "source": "security-advisories@github.com",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2021-44228": {
+      "lastModified": "2026-08-11T19:33:44.513",
+      "sha256": "7ea4d83760c23e732171e4d06399b3515f663ba4c5ae8abd8eca7c6ea55dab64",
+      "timestamp": "2026-12-10T21:40:14.277",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-20"
+            },
+            {
+              "lang": "en",
+              "value": "CWE-400"
+            },
+            {
+              "lang": "en",
+              "value": "CWE-502"
+            }
+          ],
+          "source": "security@apache.org",
+          "type": "Secondary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-917"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2022-0847": {
+      "lastModified": "2026-06-17T04:21:21.750",
+      "sha256": "6313ba798e68b97eb7b3cd55de98e08c4347b7d2b93b0d959a274993418ebe0f",
+      "timestamp": "2026-12-10T21:40:22.511",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-665"
+            }
+          ],
+          "source": "secalert@redhat.com",
+          "type": "Secondary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-665"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Secondary"
+        }
+      ]
+    },
+    "CVE-2022-22965": {
+      "lastModified": "2026-06-17T04:29:15.610",
+      "sha256": "31ed262caa7813ff0b44acca35bb81bc15b5b9c1e6f256177ee1c89ea7664d65",
+      "timestamp": "2026-12-10T21:40:30.772",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-94"
+            }
+          ],
+          "source": "security@vmware.com",
+          "type": "Secondary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-94"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        }
+      ]
+    },
+    "CVE-2022-26134": {
+      "lastModified": "2026-06-17T04:34:44.940",
+      "sha256": "cbf037c5b9f0f32c5805017e76aceaf7fc85cc0328f8e1400da568a998eef719",
+      "timestamp": "2026-12-10T21:40:39.242",
+      "weaknesses": [
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-917"
+            }
+          ],
+          "source": "nvd@nist.gov",
+          "type": "Primary"
+        },
+        {
+          "description": [
+            {
+              "lang": "en",
+              "value": "CWE-917"
+            }
+          ],
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+          "type": "Secondary"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,9471 @@
+{
+  "nvd": {
+    "CVE-2011-2523": {
+      "cwes": [
+        "CWE-78"
+      ],
+      "lastModified": "2026-06-16T23:31:30.717"
+    },
+    "CVE-2012-2122": {
+      "cwes": [
+        "CWE-287"
+      ],
+      "lastModified": "2026-06-16T23:41:02.110"
+    },
+    "CVE-2016-5195": {
+      "cwes": [
+        "CWE-362"
+      ],
+      "lastModified": "2026-06-17T00:48:56.647"
+    },
+    "CVE-2017-0144": {
+      "cwes": [],
+      "lastModified": "2026-08-14T05:16:53.770"
+    },
+    "CVE-2017-5638": {
+      "cwes": [
+        "CWE-755"
+      ],
+      "lastModified": "2026-06-17T01:20:54.013"
+    },
+    "CVE-2017-7494": {
+      "cwes": [
+        "CWE-94"
+      ],
+      "lastModified": "2026-06-17T01:24:27.813"
+    },
+    "CVE-2018-15473": {
+      "cwes": [
+        "CWE-362"
+      ],
+      "lastModified": "2026-06-17T01:42:35.090"
+    },
+    "CVE-2018-7600": {
+      "cwes": [
+        "CWE-20"
+      ],
+      "lastModified": "2026-06-17T02:03:25.850"
+    },
+    "CVE-2019-0708": {
+      "cwes": [
+        "CWE-416"
+      ],
+      "lastModified": "2026-06-17T02:08:44.017"
+    },
+    "CVE-2019-11510": {
+      "cwes": [
+        "CWE-22"
+      ],
+      "lastModified": "2026-06-17T02:13:04.277"
+    },
+    "CVE-2020-1472": {
+      "cwes": [],
+      "lastModified": "2026-06-17T03:01:29.760"
+    },
+    "CVE-2021-22205": {
+      "cwes": [
+        "CWE-94"
+      ],
+      "lastModified": "2026-08-06T05:16:35.427"
+    },
+    "CVE-2021-26855": {
+      "cwes": [
+        "CWE-918"
+      ],
+      "lastModified": "2026-08-19T19:22:24.100"
+    },
+    "CVE-2021-3156": {
+      "cwes": [
+        "CWE-193"
+      ],
+      "lastModified": "2026-06-17T04:04:45.830"
+    },
+    "CVE-2021-34527": {
+      "cwes": [],
+      "lastModified": "2026-08-10T20:15:22.807"
+    },
+    "CVE-2021-4034": {
+      "cwes": [
+        "CWE-125",
+        "CWE-787"
+      ],
+      "lastModified": "2026-08-15T04:17:57.927"
+    },
+    "CVE-2021-41773": {
+      "cwes": [
+        "CWE-22"
+      ],
+      "lastModified": "2026-06-17T04:08:53.933"
+    },
+    "CVE-2021-43798": {
+      "cwes": [
+        "CWE-22"
+      ],
+      "lastModified": "2026-06-17T04:11:27.540"
+    },
+    "CVE-2021-44228": {
+      "cwes": [
+        "CWE-20",
+        "CWE-400",
+        "CWE-502",
+        "CWE-917"
+      ],
+      "lastModified": "2026-08-11T19:33:44.513"
+    },
+    "CVE-2022-0847": {
+      "cwes": [
+        "CWE-665"
+      ],
+      "lastModified": "2026-06-17T04:21:21.750"
+    },
+    "CVE-2022-22965": {
+      "cwes": [
+        "CWE-94"
+      ],
+      "lastModified": "2026-06-17T04:29:15.610"
+    },
+    "CVE-2022-26134": {
+      "cwes": [
+        "CWE-917"
+      ],
+      "lastModified": "2026-06-17T04:34:44.940"
+    }
+  },
+  "patterns": {
+    "1": {
+      "cwe": [
+        "1191",
+        "1193",
+        "1220",
+        "1297",
+        "1311",
+        "1314",
+        "1315",
+        "1318",
+        "1320",
+        "1321",
+        "1327",
+        "276",
+        "285",
+        "434",
+        "693",
+        "732"
+      ],
+      "name": "Accessing Functionality Not Properly Constrained by ACLs",
+      "techniques": [
+        "T1574.010"
+      ]
+    },
+    "10": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "20",
+        "302",
+        "680",
+        "697",
+        "733",
+        "74",
+        "99"
+      ],
+      "name": "Buffer Overflow via Environment Variables",
+      "techniques": []
+    },
+    "100": {
+      "cwe": [
+        "119",
+        "120",
+        "129",
+        "131",
+        "680",
+        "805"
+      ],
+      "name": "Overflow Buffers",
+      "techniques": []
+    },
+    "101": {
+      "cwe": [
+        "20",
+        "74",
+        "97"
+      ],
+      "name": "Server Side Include (SSI) Injection",
+      "techniques": []
+    },
+    "102": {
+      "cwe": [
+        "294",
+        "319",
+        "522",
+        "523",
+        "614"
+      ],
+      "name": "Session Sidejacking",
+      "techniques": []
+    },
+    "103": {
+      "cwe": [
+        "1021"
+      ],
+      "name": "Clickjacking",
+      "techniques": []
+    },
+    "104": {
+      "cwe": [
+        "116",
+        "20",
+        "250",
+        "285",
+        "638"
+      ],
+      "name": "Cross Zone Scripting",
+      "techniques": []
+    },
+    "105": {
+      "cwe": [
+        "113",
+        "138",
+        "436",
+        "74"
+      ],
+      "name": "HTTP Request Splitting",
+      "techniques": []
+    },
+    "107": {
+      "cwe": [
+        "648",
+        "693"
+      ],
+      "name": "Cross Site Tracing",
+      "techniques": []
+    },
+    "108": {
+      "cwe": [
+        "114",
+        "20",
+        "74",
+        "78",
+        "89"
+      ],
+      "name": "Command Line Execution through SQL Injection",
+      "techniques": []
+    },
+    "109": {
+      "cwe": [
+        "20",
+        "564",
+        "89"
+      ],
+      "name": "Object Relational Mapping Injection",
+      "techniques": []
+    },
+    "11": {
+      "cwe": [
+        "430"
+      ],
+      "name": "Cause Web Server Misclassification",
+      "techniques": [
+        "T1036.006"
+      ]
+    },
+    "110": {
+      "cwe": [
+        "20",
+        "89"
+      ],
+      "name": "SQL Injection through SOAP Parameter Tampering",
+      "techniques": []
+    },
+    "111": {
+      "cwe": [
+        "345",
+        "346",
+        "352"
+      ],
+      "name": "JSON Hijacking (aka JavaScript Hijacking)",
+      "techniques": []
+    },
+    "112": {
+      "cwe": [
+        "326",
+        "330",
+        "521"
+      ],
+      "name": "Brute Force",
+      "techniques": [
+        "T1110"
+      ]
+    },
+    "113": {
+      "cwe": [
+        "1192"
+      ],
+      "name": "Interface Manipulation",
+      "techniques": []
+    },
+    "114": {
+      "cwe": [
+        "1244",
+        "287"
+      ],
+      "name": "Authentication Abuse",
+      "techniques": [
+        "T1548"
+      ]
+    },
+    "115": {
+      "cwe": [
+        "287"
+      ],
+      "name": "Authentication Bypass",
+      "techniques": [
+        "T1548"
+      ]
+    },
+    "116": {
+      "cwe": [
+        "1243",
+        "200"
+      ],
+      "name": "Excavation",
+      "techniques": []
+    },
+    "117": {
+      "cwe": [
+        "319"
+      ],
+      "name": "Interception",
+      "techniques": []
+    },
+    "12": {
+      "cwe": [
+        "201",
+        "306"
+      ],
+      "name": "Choosing Message Identifier",
+      "techniques": []
+    },
+    "120": {
+      "cwe": [
+        "172",
+        "173",
+        "177",
+        "181",
+        "183",
+        "184",
+        "20",
+        "692",
+        "697",
+        "74"
+      ],
+      "name": "Double Encoding",
+      "techniques": []
+    },
+    "121": {
+      "cwe": [
+        "1209",
+        "1259",
+        "1267",
+        "1270",
+        "1294",
+        "1295",
+        "1296",
+        "1302",
+        "1313",
+        "489"
+      ],
+      "name": "Exploit Non-Production Interfaces",
+      "techniques": []
+    },
+    "122": {
+      "cwe": [
+        "1317",
+        "269",
+        "732"
+      ],
+      "name": "Privilege Abuse",
+      "techniques": [
+        "T1548"
+      ]
+    },
+    "123": {
+      "cwe": [
+        "119"
+      ],
+      "name": "Buffer Manipulation",
+      "techniques": []
+    },
+    "124": {
+      "cwe": [
+        "1189",
+        "1331"
+      ],
+      "name": "Shared Resource Manipulation",
+      "techniques": []
+    },
+    "125": {
+      "cwe": [
+        "404",
+        "770"
+      ],
+      "name": "Flooding",
+      "techniques": [
+        "T1498.001",
+        "T1499"
+      ]
+    },
+    "126": {
+      "cwe": [
+        "22"
+      ],
+      "name": "Path Traversal",
+      "techniques": []
+    },
+    "127": {
+      "cwe": [
+        "276",
+        "285",
+        "288",
+        "424",
+        "425",
+        "693",
+        "732"
+      ],
+      "name": "Directory Indexing",
+      "techniques": [
+        "T1083"
+      ]
+    },
+    "128": {
+      "cwe": [
+        "682"
+      ],
+      "name": "Integer Attacks",
+      "techniques": []
+    },
+    "129": {
+      "cwe": [
+        "682",
+        "822",
+        "823"
+      ],
+      "name": "Pointer Manipulation",
+      "techniques": []
+    },
+    "13": {
+      "cwe": [
+        "15",
+        "20",
+        "200",
+        "285",
+        "302",
+        "353",
+        "73",
+        "74"
+      ],
+      "name": "Subverting Environment Variable Values",
+      "techniques": [
+        "T1562.003",
+        "T1574.006",
+        "T1574.007"
+      ]
+    },
+    "130": {
+      "cwe": [
+        "1325",
+        "404",
+        "770"
+      ],
+      "name": "Excessive Allocation",
+      "techniques": [
+        "T1499.003"
+      ]
+    },
+    "131": {
+      "cwe": [
+        "404"
+      ],
+      "name": "Resource Leak Exposure",
+      "techniques": [
+        "T1499"
+      ]
+    },
+    "132": {
+      "cwe": [
+        "59"
+      ],
+      "name": "Symlink Attack",
+      "techniques": [
+        "T1547.009"
+      ]
+    },
+    "133": {
+      "cwe": [
+        "912"
+      ],
+      "name": "Try All Common Switches",
+      "techniques": []
+    },
+    "134": {
+      "cwe": [
+        "150"
+      ],
+      "name": "Email Injection",
+      "techniques": []
+    },
+    "135": {
+      "cwe": [
+        "134",
+        "20",
+        "74"
+      ],
+      "name": "Format String Injection",
+      "techniques": []
+    },
+    "136": {
+      "cwe": [
+        "20",
+        "77",
+        "90"
+      ],
+      "name": "LDAP Injection",
+      "techniques": []
+    },
+    "137": {
+      "cwe": [
+        "88"
+      ],
+      "name": "Parameter Injection",
+      "techniques": []
+    },
+    "138": {
+      "cwe": [
+        "470"
+      ],
+      "name": "Reflection Injection",
+      "techniques": []
+    },
+    "139": {
+      "cwe": [
+        "23"
+      ],
+      "name": "Relative Path Traversal",
+      "techniques": []
+    },
+    "14": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "20",
+        "353",
+        "680",
+        "697",
+        "74"
+      ],
+      "name": "Client-side Injection-induced Buffer Overflow",
+      "techniques": []
+    },
+    "140": {
+      "cwe": [
+        "372"
+      ],
+      "name": "Bypassing of Intermediate Forms in Multiple-Form Sets",
+      "techniques": []
+    },
+    "141": {
+      "cwe": [
+        "345",
+        "346",
+        "348",
+        "349"
+      ],
+      "name": "Cache Poisoning",
+      "techniques": [
+        "T1557.002"
+      ]
+    },
+    "142": {
+      "cwe": [
+        "345",
+        "346",
+        "348",
+        "349",
+        "350"
+      ],
+      "name": "DNS Cache Poisoning",
+      "techniques": [
+        "T1584.002"
+      ]
+    },
+    "143": {
+      "cwe": [
+        "425"
+      ],
+      "name": "Detect Unpublicized Web Pages",
+      "techniques": []
+    },
+    "144": {
+      "cwe": [
+        "425"
+      ],
+      "name": "Detect Unpublicized Web Services",
+      "techniques": []
+    },
+    "145": {
+      "cwe": [
+        "354"
+      ],
+      "name": "Checksum Spoofing",
+      "techniques": []
+    },
+    "146": {
+      "cwe": [
+        "15",
+        "472"
+      ],
+      "name": "XML Schema Poisoning",
+      "techniques": []
+    },
+    "147": {
+      "cwe": [
+        "400",
+        "770"
+      ],
+      "name": "XML Ping of the Death",
+      "techniques": []
+    },
+    "148": {
+      "cwe": [
+        "345"
+      ],
+      "name": "Content Spoofing",
+      "techniques": [
+        "T1491"
+      ]
+    },
+    "149": {
+      "cwe": [
+        "377"
+      ],
+      "name": "Explore for Predictable Temporary File Names",
+      "techniques": []
+    },
+    "15": {
+      "cwe": [
+        "138",
+        "140",
+        "146",
+        "154",
+        "157",
+        "184",
+        "185",
+        "697",
+        "77",
+        "78",
+        "93"
+      ],
+      "name": "Command Delimiters",
+      "techniques": []
+    },
+    "150": {
+      "cwe": [
+        "1239",
+        "1258",
+        "1266",
+        "1272",
+        "1323",
+        "1330",
+        "552"
+      ],
+      "name": "Collect Data from Common Resource Locations",
+      "techniques": [
+        "T1003",
+        "T1119",
+        "T1213",
+        "T1530",
+        "T1555",
+        "T1602"
+      ]
+    },
+    "151": {
+      "cwe": [
+        "287"
+      ],
+      "name": "Identity Spoofing",
+      "techniques": []
+    },
+    "153": {
+      "cwe": [
+        "20"
+      ],
+      "name": "Input Data Manipulation",
+      "techniques": []
+    },
+    "154": {
+      "cwe": [
+        "451"
+      ],
+      "name": "Resource Location Spoofing",
+      "techniques": []
+    },
+    "155": {
+      "cwe": [
+        "377"
+      ],
+      "name": "Screen Temporary Files for Sensitive Information",
+      "techniques": []
+    },
+    "157": {
+      "cwe": [
+        "311"
+      ],
+      "name": "Sniffing Attacks",
+      "techniques": []
+    },
+    "158": {
+      "cwe": [
+        "311"
+      ],
+      "name": "Sniffing Network Traffic",
+      "techniques": [
+        "T1040",
+        "T1111"
+      ]
+    },
+    "159": {
+      "cwe": [
+        "706"
+      ],
+      "name": "Redirect Access to Libraries",
+      "techniques": [
+        "T1574.008"
+      ]
+    },
+    "16": {
+      "cwe": [
+        "262",
+        "263",
+        "307",
+        "308",
+        "309",
+        "521",
+        "654"
+      ],
+      "name": "Dictionary-based Password Attack",
+      "techniques": []
+    },
+    "160": {
+      "cwe": [
+        "346"
+      ],
+      "name": "Exploit Script-Based APIs",
+      "techniques": []
+    },
+    "161": {
+      "cwe": [
+        "923"
+      ],
+      "name": "Infrastructure Manipulation",
+      "techniques": []
+    },
+    "162": {
+      "cwe": [
+        "602"
+      ],
+      "name": "Manipulating Hidden Fields",
+      "techniques": []
+    },
+    "163": {
+      "cwe": [
+        "451"
+      ],
+      "name": "Spear Phishing",
+      "techniques": [
+        "T1534",
+        "T1566.001",
+        "T1566.002",
+        "T1566.003",
+        "T1598.001",
+        "T1598.002",
+        "T1598.003"
+      ]
+    },
+    "164": {
+      "cwe": [
+        "451"
+      ],
+      "name": "Mobile Phishing",
+      "techniques": []
+    },
+    "165": {
+      "cwe": [],
+      "name": "File Manipulation",
+      "techniques": [
+        "T1036.003"
+      ]
+    },
+    "166": {
+      "cwe": [
+        "1221",
+        "1232",
+        "306"
+      ],
+      "name": "Force the System to Reset Values",
+      "techniques": []
+    },
+    "167": {
+      "cwe": [
+        "1323"
+      ],
+      "name": "White Box Reverse Engineering",
+      "techniques": []
+    },
+    "168": {
+      "cwe": [
+        "212",
+        "69"
+      ],
+      "name": "Windows ::DATA Alternate Data Stream",
+      "techniques": []
+    },
+    "169": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Footprinting",
+      "techniques": [
+        "T1217",
+        "T1592",
+        "T1595"
+      ]
+    },
+    "17": {
+      "cwe": [
+        "270",
+        "272",
+        "282",
+        "285",
+        "59",
+        "693",
+        "732"
+      ],
+      "name": "Using Malicious Files",
+      "techniques": [
+        "T1574.005",
+        "T1574.010"
+      ]
+    },
+    "170": {
+      "cwe": [
+        "497"
+      ],
+      "name": "Web Application Fingerprinting",
+      "techniques": []
+    },
+    "173": {
+      "cwe": [
+        "451"
+      ],
+      "name": "Action Spoofing",
+      "techniques": []
+    },
+    "174": {
+      "cwe": [
+        "88"
+      ],
+      "name": "Flash Parameter Injection",
+      "techniques": []
+    },
+    "175": {
+      "cwe": [
+        "829"
+      ],
+      "name": "Code Inclusion",
+      "techniques": []
+    },
+    "176": {
+      "cwe": [
+        "1233",
+        "1234",
+        "1304",
+        "1328",
+        "15"
+      ],
+      "name": "Configuration/Environment Manipulation",
+      "techniques": []
+    },
+    "177": {
+      "cwe": [
+        "706"
+      ],
+      "name": "Create files with the same name as files protected with a higher classification",
+      "techniques": [
+        "T1036"
+      ]
+    },
+    "178": {
+      "cwe": [
+        "601"
+      ],
+      "name": "Cross-Site Flashing",
+      "techniques": []
+    },
+    "179": {
+      "cwe": [],
+      "name": "Calling Micro-Services Directly",
+      "techniques": []
+    },
+    "18": {
+      "cwe": [
+        "80"
+      ],
+      "name": "XSS Targeting Non-Script Elements",
+      "techniques": []
+    },
+    "180": {
+      "cwe": [
+        "1190",
+        "1191",
+        "1193",
+        "1220",
+        "1268",
+        "1280",
+        "1297",
+        "1311",
+        "1315",
+        "1318",
+        "1320",
+        "1321",
+        "732"
+      ],
+      "name": "Exploiting Incorrectly Configured Access Control Security Levels",
+      "techniques": [
+        "T1574.010"
+      ]
+    },
+    "181": {
+      "cwe": [
+        "1021"
+      ],
+      "name": "Flash File Overlay",
+      "techniques": []
+    },
+    "182": {
+      "cwe": [
+        "184",
+        "20",
+        "697"
+      ],
+      "name": "Flash Injection",
+      "techniques": []
+    },
+    "183": {
+      "cwe": [
+        "77"
+      ],
+      "name": "IMAP/SMTP Command Injection",
+      "techniques": []
+    },
+    "184": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Software Integrity Attack",
+      "techniques": []
+    },
+    "185": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Malicious Software Download",
+      "techniques": []
+    },
+    "186": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Malicious Software Update",
+      "techniques": [
+        "T1195.002"
+      ]
+    },
+    "187": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Malicious Automated Software Update via Redirection",
+      "techniques": [
+        "T1072"
+      ]
+    },
+    "188": {
+      "cwe": [
+        "1278"
+      ],
+      "name": "Reverse Engineering",
+      "techniques": []
+    },
+    "189": {
+      "cwe": [
+        "1255",
+        "1300",
+        "203"
+      ],
+      "name": "Black Box Reverse Engineering",
+      "techniques": []
+    },
+    "19": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Embedding Scripts within Scripts",
+      "techniques": [
+        "T1027.009",
+        "T1546.004",
+        "T1546.016"
+      ]
+    },
+    "190": {
+      "cwe": [
+        "912"
+      ],
+      "name": "Reverse Engineer an Executable to Expose Assumed Hidden Functionality",
+      "techniques": []
+    },
+    "191": {
+      "cwe": [
+        "798"
+      ],
+      "name": "Read Sensitive Constants Within an Executable",
+      "techniques": [
+        "T1552.001"
+      ]
+    },
+    "192": {
+      "cwe": [
+        "326"
+      ],
+      "name": "Protocol Analysis",
+      "techniques": []
+    },
+    "193": {
+      "cwe": [
+        "80",
+        "98"
+      ],
+      "name": "PHP Remote File Inclusion",
+      "techniques": []
+    },
+    "194": {
+      "cwe": [
+        "287"
+      ],
+      "name": "Fake the Source of Data",
+      "techniques": []
+    },
+    "195": {
+      "cwe": [],
+      "name": "Principal Spoof",
+      "techniques": []
+    },
+    "196": {
+      "cwe": [
+        "384",
+        "664"
+      ],
+      "name": "Session Credential Falsification through Forging",
+      "techniques": [
+        "T1134.002",
+        "T1134.003",
+        "T1606"
+      ]
+    },
+    "197": {
+      "cwe": [
+        "770",
+        "776"
+      ],
+      "name": "Exponential Data Expansion",
+      "techniques": []
+    },
+    "198": {
+      "cwe": [
+        "81"
+      ],
+      "name": "XSS Targeting Error Pages",
+      "techniques": []
+    },
+    "199": {
+      "cwe": [
+        "87"
+      ],
+      "name": "XSS Using Alternate Syntax",
+      "techniques": []
+    },
+    "2": {
+      "cwe": [
+        "645"
+      ],
+      "name": "Inducing Account Lockout",
+      "techniques": [
+        "T1531"
+      ]
+    },
+    "20": {
+      "cwe": [
+        "1204",
+        "326",
+        "327",
+        "693"
+      ],
+      "name": "Encryption Brute Forcing",
+      "techniques": []
+    },
+    "200": {
+      "cwe": [],
+      "name": "Removal of filters: Input filters, output filters, data masking",
+      "techniques": []
+    },
+    "201": {
+      "cwe": [
+        "829"
+      ],
+      "name": "Serialized Data External Linking",
+      "techniques": []
+    },
+    "202": {
+      "cwe": [
+        "602"
+      ],
+      "name": "Create Malicious Client",
+      "techniques": []
+    },
+    "203": {
+      "cwe": [
+        "15"
+      ],
+      "name": "Manipulate Registry Information",
+      "techniques": [
+        "T1112",
+        "T1647"
+      ]
+    },
+    "204": {
+      "cwe": [
+        "1239",
+        "1258",
+        "311",
+        "524"
+      ],
+      "name": "Lifting Sensitive Data Embedded in Cache",
+      "techniques": [
+        "T1005"
+      ]
+    },
+    "206": {
+      "cwe": [
+        "732"
+      ],
+      "name": "Signing Malicious Code",
+      "techniques": [
+        "T1553.002"
+      ]
+    },
+    "207": {
+      "cwe": [
+        "602"
+      ],
+      "name": "Removing Important Client Functionality",
+      "techniques": []
+    },
+    "208": {
+      "cwe": [
+        "602"
+      ],
+      "name": "Removing/short-circuiting 'Purse' logic: removing/mutating 'cash' decrements",
+      "techniques": []
+    },
+    "209": {
+      "cwe": [
+        "20",
+        "646",
+        "79"
+      ],
+      "name": "XSS Using MIME Type Mismatch",
+      "techniques": []
+    },
+    "21": {
+      "cwe": [
+        "290",
+        "302",
+        "346",
+        "384",
+        "539",
+        "6",
+        "602",
+        "642",
+        "664"
+      ],
+      "name": "Exploitation of Trusted Identifiers",
+      "techniques": [
+        "T1134",
+        "T1528",
+        "T1539"
+      ]
+    },
+    "212": {
+      "cwe": [
+        "1242",
+        "1246",
+        "1281"
+      ],
+      "name": "Functionality Misuse",
+      "techniques": []
+    },
+    "215": {
+      "cwe": [
+        "209",
+        "532"
+      ],
+      "name": "Fuzzing for application mapping",
+      "techniques": []
+    },
+    "216": {
+      "cwe": [
+        "306"
+      ],
+      "name": "Communication Channel Manipulation",
+      "techniques": []
+    },
+    "217": {
+      "cwe": [
+        "201"
+      ],
+      "name": "Exploiting Incorrectly Configured SSL/TLS",
+      "techniques": []
+    },
+    "218": {
+      "cwe": [
+        "345"
+      ],
+      "name": "Spoofing of UDDI/ebXML Messages",
+      "techniques": []
+    },
+    "219": {
+      "cwe": [
+        "441",
+        "610"
+      ],
+      "name": "XML Routing Detour Attacks",
+      "techniques": []
+    },
+    "22": {
+      "cwe": [
+        "20",
+        "200",
+        "287",
+        "290",
+        "693"
+      ],
+      "name": "Exploiting Trust in Client",
+      "techniques": []
+    },
+    "220": {
+      "cwe": [
+        "757"
+      ],
+      "name": "Client-Server Protocol Manipulation",
+      "techniques": []
+    },
+    "221": {
+      "cwe": [
+        "611"
+      ],
+      "name": "Data Serialization External Entities Blowup",
+      "techniques": []
+    },
+    "222": {
+      "cwe": [
+        "1021"
+      ],
+      "name": "iFrame Overlay",
+      "techniques": []
+    },
+    "224": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Fingerprinting",
+      "techniques": []
+    },
+    "226": {
+      "cwe": [
+        "472",
+        "565"
+      ],
+      "name": "Session Credential Falsification through Manipulation",
+      "techniques": []
+    },
+    "227": {
+      "cwe": [
+        "400"
+      ],
+      "name": "Sustained Client Engagement",
+      "techniques": [
+        "T1499"
+      ]
+    },
+    "228": {
+      "cwe": [
+        "829"
+      ],
+      "name": "DTD Injection",
+      "techniques": []
+    },
+    "229": {
+      "cwe": [
+        "770"
+      ],
+      "name": "Serialized Data Parameter Blowup",
+      "techniques": []
+    },
+    "23": {
+      "cwe": [
+        "20"
+      ],
+      "name": "File Content Injection",
+      "techniques": []
+    },
+    "230": {
+      "cwe": [
+        "112",
+        "20",
+        "674",
+        "770"
+      ],
+      "name": "Serialized Data with Nested Payloads",
+      "techniques": []
+    },
+    "231": {
+      "cwe": [
+        "112",
+        "20",
+        "674",
+        "770"
+      ],
+      "name": "Oversized Serialized Data Payloads",
+      "techniques": []
+    },
+    "233": {
+      "cwe": [
+        "1264",
+        "1311",
+        "269"
+      ],
+      "name": "Privilege Escalation",
+      "techniques": [
+        "T1548"
+      ]
+    },
+    "234": {
+      "cwe": [
+        "648",
+        "732"
+      ],
+      "name": "Hijacking a privileged process",
+      "techniques": []
+    },
+    "237": {
+      "cwe": [
+        "693"
+      ],
+      "name": "Escaping a Sandbox by Calling Code in Another Language",
+      "techniques": []
+    },
+    "24": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "20",
+        "680",
+        "697",
+        "733",
+        "74"
+      ],
+      "name": "Filter Failure through Buffer Overflow",
+      "techniques": []
+    },
+    "240": {
+      "cwe": [
+        "99"
+      ],
+      "name": "Resource Injection",
+      "techniques": []
+    },
+    "242": {
+      "cwe": [
+        "94"
+      ],
+      "name": "Code Injection",
+      "techniques": []
+    },
+    "243": {
+      "cwe": [
+        "83"
+      ],
+      "name": "XSS Targeting HTML Attributes",
+      "techniques": []
+    },
+    "244": {
+      "cwe": [
+        "83"
+      ],
+      "name": "XSS Targeting URI Placeholders",
+      "techniques": []
+    },
+    "245": {
+      "cwe": [
+        "85"
+      ],
+      "name": "XSS Using Doubled Characters",
+      "techniques": []
+    },
+    "247": {
+      "cwe": [
+        "86"
+      ],
+      "name": "XSS Using Invalid Characters",
+      "techniques": []
+    },
+    "248": {
+      "cwe": [
+        "77"
+      ],
+      "name": "Command Injection",
+      "techniques": []
+    },
+    "25": {
+      "cwe": [
+        "1322",
+        "412",
+        "567",
+        "662",
+        "667",
+        "833"
+      ],
+      "name": "Forced Deadlock",
+      "techniques": [
+        "T1499.004"
+      ]
+    },
+    "250": {
+      "cwe": [
+        "20",
+        "707",
+        "74",
+        "91"
+      ],
+      "name": "XML Injection",
+      "techniques": []
+    },
+    "251": {
+      "cwe": [
+        "829"
+      ],
+      "name": "Local Code Inclusion",
+      "techniques": [
+        "T1055"
+      ]
+    },
+    "252": {
+      "cwe": [
+        "829"
+      ],
+      "name": "PHP Local File Inclusion",
+      "techniques": []
+    },
+    "253": {
+      "cwe": [
+        "829"
+      ],
+      "name": "Remote Code Inclusion",
+      "techniques": []
+    },
+    "256": {
+      "cwe": [
+        "805"
+      ],
+      "name": "SOAP Array Overflow",
+      "techniques": []
+    },
+    "26": {
+      "cwe": [
+        "1223",
+        "1254",
+        "1298",
+        "362",
+        "363",
+        "366",
+        "368",
+        "370",
+        "662",
+        "665",
+        "667",
+        "689"
+      ],
+      "name": "Leveraging Race Conditions",
+      "techniques": []
+    },
+    "261": {
+      "cwe": [
+        "20"
+      ],
+      "name": "Fuzzing for garnering other adjacent user/sensitive data",
+      "techniques": []
+    },
+    "263": {
+      "cwe": [
+        "829"
+      ],
+      "name": "Force Use of Corrupted Files",
+      "techniques": []
+    },
+    "267": {
+      "cwe": [
+        "172",
+        "173",
+        "180",
+        "181",
+        "20",
+        "692",
+        "697",
+        "73",
+        "74"
+      ],
+      "name": "Leverage Alternate Encoding",
+      "techniques": [
+        "T1027"
+      ]
+    },
+    "268": {
+      "cwe": [
+        "117"
+      ],
+      "name": "Audit Log Manipulation",
+      "techniques": [
+        "T1070",
+        "T1562.002",
+        "T1562.003",
+        "T1562.008"
+      ]
+    },
+    "27": {
+      "cwe": [
+        "367",
+        "61",
+        "662",
+        "667",
+        "689"
+      ],
+      "name": "Leveraging Race Conditions via Symbolic Links",
+      "techniques": []
+    },
+    "270": {
+      "cwe": [
+        "15"
+      ],
+      "name": "Modification of Registry Run Keys",
+      "techniques": [
+        "T1547.001",
+        "T1547.014"
+      ]
+    },
+    "271": {
+      "cwe": [
+        "15"
+      ],
+      "name": "Schema Poisoning",
+      "techniques": []
+    },
+    "272": {
+      "cwe": [],
+      "name": "Protocol Manipulation",
+      "techniques": []
+    },
+    "273": {
+      "cwe": [
+        "436",
+        "444",
+        "74"
+      ],
+      "name": "HTTP Response Smuggling",
+      "techniques": []
+    },
+    "274": {
+      "cwe": [
+        "302",
+        "654"
+      ],
+      "name": "HTTP Verb Tampering",
+      "techniques": []
+    },
+    "275": {
+      "cwe": [
+        "350"
+      ],
+      "name": "DNS Rebinding",
+      "techniques": []
+    },
+    "276": {
+      "cwe": [
+        "707"
+      ],
+      "name": "Inter-component Protocol Manipulation",
+      "techniques": []
+    },
+    "277": {
+      "cwe": [
+        "707"
+      ],
+      "name": "Data Interchange Protocol Manipulation",
+      "techniques": []
+    },
+    "278": {
+      "cwe": [
+        "707"
+      ],
+      "name": "Web Services Protocol Manipulation",
+      "techniques": []
+    },
+    "279": {
+      "cwe": [
+        "707"
+      ],
+      "name": "SOAP Manipulation",
+      "techniques": []
+    },
+    "28": {
+      "cwe": [
+        "20",
+        "74"
+      ],
+      "name": "Fuzzing",
+      "techniques": []
+    },
+    "285": {
+      "cwe": [
+        "200"
+      ],
+      "name": "ICMP Echo Request Ping",
+      "techniques": []
+    },
+    "287": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP SYN Scan",
+      "techniques": []
+    },
+    "29": {
+      "cwe": [
+        "362",
+        "366",
+        "367",
+        "368",
+        "370",
+        "662",
+        "663",
+        "665",
+        "691"
+      ],
+      "name": "Leveraging Time-of-Check and Time-of-Use (TOCTOU) Race Conditions",
+      "techniques": []
+    },
+    "290": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Enumerate Mail Exchange (MX) Records",
+      "techniques": []
+    },
+    "291": {
+      "cwe": [
+        "200"
+      ],
+      "name": "DNS Zone Transfers",
+      "techniques": []
+    },
+    "292": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Host Discovery",
+      "techniques": [
+        "T1018"
+      ]
+    },
+    "293": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Traceroute Route Enumeration",
+      "techniques": []
+    },
+    "294": {
+      "cwe": [
+        "200"
+      ],
+      "name": "ICMP Address Mask Request",
+      "techniques": []
+    },
+    "295": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Timestamp Request",
+      "techniques": [
+        "T1124"
+      ]
+    },
+    "296": {
+      "cwe": [
+        "200"
+      ],
+      "name": "ICMP Information Request",
+      "techniques": []
+    },
+    "297": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP ACK Ping",
+      "techniques": []
+    },
+    "298": {
+      "cwe": [
+        "200"
+      ],
+      "name": "UDP Ping",
+      "techniques": []
+    },
+    "299": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP SYN Ping",
+      "techniques": []
+    },
+    "3": {
+      "cwe": [
+        "172",
+        "173",
+        "179",
+        "180",
+        "181",
+        "183",
+        "184",
+        "20",
+        "41",
+        "697",
+        "707",
+        "74"
+      ],
+      "name": "Using Leading 'Ghost' Character Sequences to Bypass Input Filters",
+      "techniques": []
+    },
+    "30": {
+      "cwe": [
+        "270"
+      ],
+      "name": "Hijacking a Privileged Thread of Execution",
+      "techniques": [
+        "T1055.003"
+      ]
+    },
+    "300": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Port Scanning",
+      "techniques": [
+        "T1046"
+      ]
+    },
+    "301": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Connect Scan",
+      "techniques": []
+    },
+    "302": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP FIN Scan",
+      "techniques": []
+    },
+    "303": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Xmas Scan",
+      "techniques": []
+    },
+    "304": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Null Scan",
+      "techniques": []
+    },
+    "305": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP ACK Scan",
+      "techniques": []
+    },
+    "306": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Window Scan",
+      "techniques": []
+    },
+    "307": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP RPC Scan",
+      "techniques": []
+    },
+    "308": {
+      "cwe": [
+        "200"
+      ],
+      "name": "UDP Scan",
+      "techniques": []
+    },
+    "309": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Network Topology Mapping",
+      "techniques": [
+        "T1016",
+        "T1049",
+        "T1590"
+      ]
+    },
+    "31": {
+      "cwe": [
+        "113",
+        "20",
+        "302",
+        "311",
+        "315",
+        "384",
+        "472",
+        "539",
+        "565",
+        "602",
+        "642"
+      ],
+      "name": "Accessing/Intercepting/Modifying HTTP Cookies",
+      "techniques": [
+        "T1539"
+      ]
+    },
+    "310": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Scanning for Vulnerable Software",
+      "techniques": []
+    },
+    "312": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Active OS Fingerprinting",
+      "techniques": [
+        "T1082"
+      ]
+    },
+    "313": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Passive OS Fingerprinting",
+      "techniques": [
+        "T1082"
+      ]
+    },
+    "317": {
+      "cwe": [
+        "200"
+      ],
+      "name": "IP ID Sequencing Probe",
+      "techniques": []
+    },
+    "318": {
+      "cwe": [
+        "200"
+      ],
+      "name": "IP 'ID' Echoed Byte-Order Probe",
+      "techniques": []
+    },
+    "319": {
+      "cwe": [
+        "200"
+      ],
+      "name": "IP (DF) 'Don't Fragment Bit' Echoing Probe",
+      "techniques": []
+    },
+    "32": {
+      "cwe": [
+        "80"
+      ],
+      "name": "XSS Through HTTP Query Strings",
+      "techniques": []
+    },
+    "320": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Timestamp Probe",
+      "techniques": []
+    },
+    "321": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Sequence Number Probe",
+      "techniques": []
+    },
+    "322": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP (ISN) Greatest Common Divisor Probe",
+      "techniques": []
+    },
+    "323": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP (ISN) Counter Rate Probe",
+      "techniques": []
+    },
+    "324": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP (ISN) Sequence Predictability Probe",
+      "techniques": []
+    },
+    "325": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Congestion Control Flag (ECN) Probe",
+      "techniques": []
+    },
+    "326": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Initial Window Size Probe",
+      "techniques": []
+    },
+    "327": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP Options Probe",
+      "techniques": []
+    },
+    "328": {
+      "cwe": [
+        "200"
+      ],
+      "name": "TCP 'RST' Flag Checksum Probe",
+      "techniques": []
+    },
+    "329": {
+      "cwe": [
+        "200"
+      ],
+      "name": "ICMP Error Message Quoting Probe",
+      "techniques": []
+    },
+    "33": {
+      "cwe": [
+        "444"
+      ],
+      "name": "HTTP Request Smuggling",
+      "techniques": []
+    },
+    "330": {
+      "cwe": [
+        "200"
+      ],
+      "name": "ICMP Error Message Echoing Integrity Probe",
+      "techniques": []
+    },
+    "331": {
+      "cwe": [
+        "204"
+      ],
+      "name": "ICMP IP Total Length Field Probe",
+      "techniques": []
+    },
+    "332": {
+      "cwe": [
+        "204"
+      ],
+      "name": "ICMP IP 'ID' Field Error Message Probe",
+      "techniques": []
+    },
+    "34": {
+      "cwe": [
+        "113",
+        "138",
+        "436",
+        "74"
+      ],
+      "name": "HTTP Response Splitting",
+      "techniques": []
+    },
+    "35": {
+      "cwe": [
+        "270",
+        "272",
+        "282",
+        "59",
+        "94",
+        "95",
+        "96",
+        "97"
+      ],
+      "name": "Leverage Executable Code in Non-Executable Files",
+      "techniques": [
+        "T1027.006",
+        "T1027.009",
+        "T1564.009"
+      ]
+    },
+    "36": {
+      "cwe": [
+        "1242",
+        "306",
+        "693",
+        "695"
+      ],
+      "name": "Using Unpublished Interfaces or Functionality",
+      "techniques": []
+    },
+    "37": {
+      "cwe": [
+        "1239",
+        "1258",
+        "1266",
+        "1272",
+        "1278",
+        "1301",
+        "1330",
+        "226",
+        "311",
+        "312",
+        "314",
+        "315",
+        "318",
+        "525"
+      ],
+      "name": "Retrieve Embedded Sensitive Data",
+      "techniques": [
+        "T1005",
+        "T1552.004"
+      ]
+    },
+    "38": {
+      "cwe": [
+        "426",
+        "427"
+      ],
+      "name": "Leveraging/Manipulating Configuration File Search Paths",
+      "techniques": [
+        "T1574.007",
+        "T1574.009"
+      ]
+    },
+    "383": {
+      "cwe": [
+        "311",
+        "319",
+        "419",
+        "602"
+      ],
+      "name": "Harvesting Information via API Event Monitoring",
+      "techniques": [
+        "T1056.004"
+      ]
+    },
+    "384": {
+      "cwe": [
+        "311",
+        "345",
+        "346",
+        "471",
+        "602"
+      ],
+      "name": "Application API Message Manipulation via Man-in-the-Middle",
+      "techniques": []
+    },
+    "385": {
+      "cwe": [
+        "311",
+        "345",
+        "346",
+        "471",
+        "602"
+      ],
+      "name": "Transaction or Event Tampering via Application API Manipulation",
+      "techniques": []
+    },
+    "386": {
+      "cwe": [
+        "311",
+        "345",
+        "346",
+        "471",
+        "602"
+      ],
+      "name": "Application API Navigation Remapping",
+      "techniques": []
+    },
+    "387": {
+      "cwe": [
+        "311",
+        "345",
+        "346",
+        "471",
+        "602"
+      ],
+      "name": "Navigation Remapping To Propagate Malicious Content",
+      "techniques": []
+    },
+    "388": {
+      "cwe": [
+        "311",
+        "345",
+        "346",
+        "471",
+        "602"
+      ],
+      "name": "Application API Button Hijacking",
+      "techniques": []
+    },
+    "389": {
+      "cwe": [
+        "353"
+      ],
+      "name": "Content Spoofing Via Application API Manipulation",
+      "techniques": []
+    },
+    "39": {
+      "cwe": [
+        "233",
+        "285",
+        "302",
+        "315",
+        "353",
+        "384",
+        "472",
+        "539",
+        "565"
+      ],
+      "name": "Manipulating Opaque Client-based Data Tokens",
+      "techniques": []
+    },
+    "390": {
+      "cwe": [],
+      "name": "Bypassing Physical Security",
+      "techniques": []
+    },
+    "391": {
+      "cwe": [],
+      "name": "Bypassing Physical Locks",
+      "techniques": []
+    },
+    "392": {
+      "cwe": [],
+      "name": "Lock Bumping",
+      "techniques": []
+    },
+    "393": {
+      "cwe": [],
+      "name": "Lock Picking",
+      "techniques": []
+    },
+    "394": {
+      "cwe": [],
+      "name": "Using a Snap Gun Lock to Force a Lock",
+      "techniques": []
+    },
+    "395": {
+      "cwe": [],
+      "name": "Bypassing Electronic Locks and Access Controls",
+      "techniques": []
+    },
+    "397": {
+      "cwe": [],
+      "name": "Cloning Magnetic Strip Cards",
+      "techniques": []
+    },
+    "398": {
+      "cwe": [],
+      "name": "Magnetic Strip Card Brute Force Attacks",
+      "techniques": []
+    },
+    "399": {
+      "cwe": [],
+      "name": "Cloning RFID Cards or Chips",
+      "techniques": []
+    },
+    "4": {
+      "cwe": [
+        "173",
+        "291"
+      ],
+      "name": "Using Alternative IP Address Encodings",
+      "techniques": []
+    },
+    "40": {
+      "cwe": [
+        "77"
+      ],
+      "name": "Manipulating Writeable Terminal Devices",
+      "techniques": []
+    },
+    "400": {
+      "cwe": [],
+      "name": "RFID Chip Deactivation or Destruction",
+      "techniques": []
+    },
+    "401": {
+      "cwe": [
+        "1263"
+      ],
+      "name": "Physically Hacking Hardware",
+      "techniques": []
+    },
+    "402": {
+      "cwe": [
+        "285"
+      ],
+      "name": "Bypassing ATA Password Security",
+      "techniques": []
+    },
+    "406": {
+      "cwe": [],
+      "name": "Dumpster Diving",
+      "techniques": []
+    },
+    "407": {
+      "cwe": [],
+      "name": "Pretexting",
+      "techniques": [
+        "T1589"
+      ]
+    },
+    "41": {
+      "cwe": [
+        "150",
+        "697",
+        "88"
+      ],
+      "name": "Using Meta-characters in E-mail Headers to Inject Malicious Payloads",
+      "techniques": []
+    },
+    "410": {
+      "cwe": [],
+      "name": "Information Elicitation",
+      "techniques": []
+    },
+    "412": {
+      "cwe": [],
+      "name": "Pretexting via Customer Service",
+      "techniques": []
+    },
+    "413": {
+      "cwe": [],
+      "name": "Pretexting via Tech Support",
+      "techniques": []
+    },
+    "414": {
+      "cwe": [],
+      "name": "Pretexting via Delivery Person",
+      "techniques": []
+    },
+    "415": {
+      "cwe": [],
+      "name": "Pretexting via Phone",
+      "techniques": []
+    },
+    "416": {
+      "cwe": [],
+      "name": "Manipulate Human Behavior",
+      "techniques": []
+    },
+    "417": {
+      "cwe": [],
+      "name": "Influence Perception",
+      "techniques": []
+    },
+    "418": {
+      "cwe": [],
+      "name": "Influence Perception of Reciprocation",
+      "techniques": []
+    },
+    "42": {
+      "cwe": [
+        "119",
+        "120",
+        "20",
+        "74"
+      ],
+      "name": "MIME Conversion",
+      "techniques": []
+    },
+    "420": {
+      "cwe": [],
+      "name": "Influence Perception of Scarcity",
+      "techniques": []
+    },
+    "421": {
+      "cwe": [],
+      "name": "Influence Perception of Authority",
+      "techniques": []
+    },
+    "422": {
+      "cwe": [],
+      "name": "Influence Perception of Commitment and Consistency",
+      "techniques": []
+    },
+    "423": {
+      "cwe": [],
+      "name": "Influence Perception of Liking",
+      "techniques": []
+    },
+    "424": {
+      "cwe": [],
+      "name": "Influence Perception of Consensus or Social Proof",
+      "techniques": []
+    },
+    "425": {
+      "cwe": [],
+      "name": "Target Influence via Framing",
+      "techniques": []
+    },
+    "426": {
+      "cwe": [],
+      "name": "Influence via Incentives",
+      "techniques": []
+    },
+    "427": {
+      "cwe": [],
+      "name": "Influence via Psychological Principles",
+      "techniques": []
+    },
+    "428": {
+      "cwe": [],
+      "name": "Influence via Modes of Thinking",
+      "techniques": []
+    },
+    "429": {
+      "cwe": [],
+      "name": "Target Influence via Eye Cues",
+      "techniques": []
+    },
+    "43": {
+      "cwe": [
+        "179",
+        "181",
+        "183",
+        "184",
+        "20",
+        "697",
+        "707",
+        "74",
+        "77",
+        "78"
+      ],
+      "name": "Exploiting Multiple Input Interpretation Layers",
+      "techniques": []
+    },
+    "433": {
+      "cwe": [],
+      "name": "Target Influence via The Human Buffer Overflow",
+      "techniques": []
+    },
+    "434": {
+      "cwe": [],
+      "name": "Target Influence via Interview and Interrogation",
+      "techniques": []
+    },
+    "435": {
+      "cwe": [],
+      "name": "Target Influence via Instant Rapport",
+      "techniques": []
+    },
+    "438": {
+      "cwe": [],
+      "name": "Modification During Manufacture",
+      "techniques": [
+        "T1195"
+      ]
+    },
+    "439": {
+      "cwe": [
+        "1269"
+      ],
+      "name": "Manipulation During Distribution",
+      "techniques": [
+        "T1195"
+      ]
+    },
+    "44": {
+      "cwe": [
+        "119",
+        "120",
+        "697"
+      ],
+      "name": "Overflow Binary Resource File",
+      "techniques": []
+    },
+    "440": {
+      "cwe": [],
+      "name": "Hardware Integrity Attack",
+      "techniques": [
+        "T1195.003",
+        "T1200"
+      ]
+    },
+    "441": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Malicious Logic Insertion",
+      "techniques": []
+    },
+    "442": {
+      "cwe": [
+        "506"
+      ],
+      "name": "Infected Software",
+      "techniques": [
+        "T1195.001",
+        "T1195.002"
+      ]
+    },
+    "443": {
+      "cwe": [],
+      "name": "Malicious Logic Inserted Into Product by Authorized Developer",
+      "techniques": [
+        "T1195.002",
+        "T1195.003"
+      ]
+    },
+    "444": {
+      "cwe": [],
+      "name": "Development Alteration",
+      "techniques": []
+    },
+    "445": {
+      "cwe": [],
+      "name": "Malicious Logic Insertion into Product Software via Configuration Management Manipulation",
+      "techniques": [
+        "T1195.001"
+      ]
+    },
+    "446": {
+      "cwe": [],
+      "name": "Malicious Logic Insertion into Product via Inclusion of Third-Party Component",
+      "techniques": [
+        "T1195"
+      ]
+    },
+    "447": {
+      "cwe": [],
+      "name": "Design Alteration",
+      "techniques": []
+    },
+    "448": {
+      "cwe": [
+        "506"
+      ],
+      "name": "Embed Virus into DLL",
+      "techniques": [
+        "T1027.009"
+      ]
+    },
+    "45": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "20",
+        "285",
+        "302",
+        "680",
+        "697",
+        "74"
+      ],
+      "name": "Buffer Overflow via Symbolic Links",
+      "techniques": []
+    },
+    "452": {
+      "cwe": [],
+      "name": "Infected Hardware",
+      "techniques": []
+    },
+    "456": {
+      "cwe": [
+        "1257",
+        "1260",
+        "1274",
+        "1312",
+        "1316"
+      ],
+      "name": "Infected Memory",
+      "techniques": []
+    },
+    "457": {
+      "cwe": [
+        "1299"
+      ],
+      "name": "USB Memory Attacks",
+      "techniques": [
+        "T1091",
+        "T1092"
+      ]
+    },
+    "458": {
+      "cwe": [
+        "1282"
+      ],
+      "name": "Flash Memory Attacks",
+      "techniques": []
+    },
+    "459": {
+      "cwe": [
+        "290",
+        "295",
+        "327"
+      ],
+      "name": "Creating a Rogue Certification Authority Certificate",
+      "techniques": []
+    },
+    "46": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "20",
+        "680",
+        "697",
+        "733",
+        "74"
+      ],
+      "name": "Overflow Variables and Tags",
+      "techniques": []
+    },
+    "460": {
+      "cwe": [
+        "147",
+        "235",
+        "88"
+      ],
+      "name": "HTTP Parameter Pollution (HPP)",
+      "techniques": []
+    },
+    "461": {
+      "cwe": [
+        "290",
+        "328"
+      ],
+      "name": "Web Services API Signature Forgery Leveraging Hash Function Extension Weakness",
+      "techniques": []
+    },
+    "462": {
+      "cwe": [
+        "208",
+        "352",
+        "385"
+      ],
+      "name": "Cross-Domain Search Timing",
+      "techniques": []
+    },
+    "463": {
+      "cwe": [
+        "209",
+        "347",
+        "354",
+        "514",
+        "649",
+        "696"
+      ],
+      "name": "Padding Oracle Crypto Attack",
+      "techniques": []
+    },
+    "464": {
+      "cwe": [
+        "359"
+      ],
+      "name": "Evercookie",
+      "techniques": [
+        "T1606.001"
+      ]
+    },
+    "465": {
+      "cwe": [
+        "441"
+      ],
+      "name": "Transparent Proxy Abuse",
+      "techniques": [
+        "T1090.001"
+      ]
+    },
+    "466": {
+      "cwe": [
+        "300"
+      ],
+      "name": "Leveraging Active Adversary in the Middle Attacks to Bypass Same Origin Policy",
+      "techniques": []
+    },
+    "467": {
+      "cwe": [
+        "352",
+        "359"
+      ],
+      "name": "Cross Site Identification",
+      "techniques": []
+    },
+    "468": {
+      "cwe": [
+        "149",
+        "177",
+        "707",
+        "838"
+      ],
+      "name": "Generic Cross-Browser Cross-Domain Theft",
+      "techniques": []
+    },
+    "469": {
+      "cwe": [
+        "770",
+        "772"
+      ],
+      "name": "HTTP DoS",
+      "techniques": [
+        "T1499.002"
+      ]
+    },
+    "47": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "130",
+        "131",
+        "20",
+        "680",
+        "697",
+        "74"
+      ],
+      "name": "Buffer Overflow via Parameter Expansion",
+      "techniques": []
+    },
+    "470": {
+      "cwe": [
+        "250",
+        "89"
+      ],
+      "name": "Expanding Control over the Operating System from the Database",
+      "techniques": []
+    },
+    "471": {
+      "cwe": [
+        "427"
+      ],
+      "name": "Search Order Hijacking",
+      "techniques": [
+        "T1574.001",
+        "T1574.004",
+        "T1574.008"
+      ]
+    },
+    "472": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Browser Fingerprinting",
+      "techniques": []
+    },
+    "473": {
+      "cwe": [
+        "20",
+        "290",
+        "327"
+      ],
+      "name": "Signature Spoof",
+      "techniques": [
+        "T1036.001",
+        "T1553.002"
+      ]
+    },
+    "474": {
+      "cwe": [
+        "522"
+      ],
+      "name": "Signature Spoofing by Key Theft",
+      "techniques": [
+        "T1552.004"
+      ]
+    },
+    "475": {
+      "cwe": [
+        "295",
+        "327",
+        "347"
+      ],
+      "name": "Signature Spoofing by Improper Validation",
+      "techniques": []
+    },
+    "476": {
+      "cwe": [
+        "290"
+      ],
+      "name": "Signature Spoofing by Misrepresentation",
+      "techniques": []
+    },
+    "477": {
+      "cwe": [
+        "311",
+        "319",
+        "693"
+      ],
+      "name": "Signature Spoofing by Mixing Signed and Unsigned Content",
+      "techniques": []
+    },
+    "478": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Modification of Windows Service Configuration",
+      "techniques": [
+        "T1543.003",
+        "T1574.011"
+      ]
+    },
+    "479": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Malicious Root Certificate",
+      "techniques": [
+        "T1553.004"
+      ]
+    },
+    "48": {
+      "cwe": [
+        "241",
+        "706"
+      ],
+      "name": "Passing Local Filenames to Functions That Expect a URL",
+      "techniques": []
+    },
+    "480": {
+      "cwe": [
+        "693"
+      ],
+      "name": "Escaping Virtualization",
+      "techniques": [
+        "T1611"
+      ]
+    },
+    "481": {
+      "cwe": [
+        "923"
+      ],
+      "name": "Contradictory Destinations in Traffic Routing Schemes",
+      "techniques": [
+        "T1090.004"
+      ]
+    },
+    "482": {
+      "cwe": [
+        "770"
+      ],
+      "name": "TCP Flood",
+      "techniques": [
+        "T1498.001",
+        "T1499.001",
+        "T1499.002"
+      ]
+    },
+    "485": {
+      "cwe": [
+        "330"
+      ],
+      "name": "Signature Spoofing by Key Recreation",
+      "techniques": [
+        "T1552.004"
+      ]
+    },
+    "486": {
+      "cwe": [
+        "770"
+      ],
+      "name": "UDP Flood",
+      "techniques": []
+    },
+    "487": {
+      "cwe": [
+        "770"
+      ],
+      "name": "ICMP Flood",
+      "techniques": []
+    },
+    "488": {
+      "cwe": [
+        "770"
+      ],
+      "name": "HTTP Flood",
+      "techniques": [
+        "T1499.002"
+      ]
+    },
+    "489": {
+      "cwe": [
+        "770"
+      ],
+      "name": "SSL Flood",
+      "techniques": [
+        "T1499.002"
+      ]
+    },
+    "49": {
+      "cwe": [
+        "257",
+        "262",
+        "263",
+        "307",
+        "308",
+        "309",
+        "521",
+        "654"
+      ],
+      "name": "Password Brute Forcing",
+      "techniques": [
+        "T1110.001"
+      ]
+    },
+    "490": {
+      "cwe": [
+        "770"
+      ],
+      "name": "Amplification",
+      "techniques": [
+        "T1498.002"
+      ]
+    },
+    "491": {
+      "cwe": [
+        "770"
+      ],
+      "name": "Quadratic Data Expansion",
+      "techniques": []
+    },
+    "492": {
+      "cwe": [
+        "1333",
+        "400"
+      ],
+      "name": "Regular Expression Exponential Blowup",
+      "techniques": []
+    },
+    "493": {
+      "cwe": [
+        "770"
+      ],
+      "name": "SOAP Array Blowup",
+      "techniques": []
+    },
+    "494": {
+      "cwe": [
+        "404",
+        "770"
+      ],
+      "name": "TCP Fragmentation",
+      "techniques": []
+    },
+    "495": {
+      "cwe": [
+        "404",
+        "770"
+      ],
+      "name": "UDP Fragmentation",
+      "techniques": []
+    },
+    "496": {
+      "cwe": [
+        "404",
+        "770"
+      ],
+      "name": "ICMP Fragmentation",
+      "techniques": []
+    },
+    "497": {
+      "cwe": [
+        "200"
+      ],
+      "name": "File Discovery",
+      "techniques": [
+        "T1083"
+      ]
+    },
+    "498": {
+      "cwe": [
+        "359"
+      ],
+      "name": "Probe iOS Screenshots",
+      "techniques": []
+    },
+    "499": {
+      "cwe": [
+        "925"
+      ],
+      "name": "Android Intent Intercept",
+      "techniques": []
+    },
+    "5": {
+      "cwe": [
+        "285"
+      ],
+      "name": "Blue Boxing",
+      "techniques": []
+    },
+    "50": {
+      "cwe": [
+        "522",
+        "640"
+      ],
+      "name": "Password Recovery Exploitation",
+      "techniques": []
+    },
+    "500": {
+      "cwe": [
+        "749",
+        "940"
+      ],
+      "name": "WebView Injection",
+      "techniques": []
+    },
+    "501": {
+      "cwe": [
+        "923"
+      ],
+      "name": "Android Activity Hijack",
+      "techniques": []
+    },
+    "502": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Intent Spoof",
+      "techniques": []
+    },
+    "503": {
+      "cwe": [
+        "284"
+      ],
+      "name": "WebView Exposure",
+      "techniques": []
+    },
+    "504": {
+      "cwe": [
+        "1021"
+      ],
+      "name": "Task Impersonation",
+      "techniques": [
+        "T1036.004"
+      ]
+    },
+    "505": {
+      "cwe": [],
+      "name": "Scheme Squatting",
+      "techniques": []
+    },
+    "506": {
+      "cwe": [
+        "1021"
+      ],
+      "name": "Tapjacking",
+      "techniques": []
+    },
+    "507": {
+      "cwe": [],
+      "name": "Physical Theft",
+      "techniques": []
+    },
+    "508": {
+      "cwe": [
+        "200",
+        "359"
+      ],
+      "name": "Shoulder Surfing",
+      "techniques": []
+    },
+    "509": {
+      "cwe": [
+        "262",
+        "263",
+        "294",
+        "308",
+        "309",
+        "521",
+        "522"
+      ],
+      "name": "Kerberoasting",
+      "techniques": [
+        "T1558.003"
+      ]
+    },
+    "51": {
+      "cwe": [
+        "285",
+        "693",
+        "74"
+      ],
+      "name": "Poison Web Service Registry",
+      "techniques": []
+    },
+    "510": {
+      "cwe": [
+        "346"
+      ],
+      "name": "SaaS User Request Forgery",
+      "techniques": []
+    },
+    "511": {
+      "cwe": [],
+      "name": "Infiltration of Software Development Environment",
+      "techniques": [
+        "T1195.001"
+      ]
+    },
+    "516": {
+      "cwe": [],
+      "name": "Hardware Component Substitution During Baselining",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "517": {
+      "cwe": [],
+      "name": "Documentation Alteration to Circumvent Dial-down",
+      "techniques": []
+    },
+    "518": {
+      "cwe": [],
+      "name": "Documentation Alteration to Produce Under-performing Systems",
+      "techniques": []
+    },
+    "519": {
+      "cwe": [],
+      "name": "Documentation Alteration to Cause Errors in System Design",
+      "techniques": []
+    },
+    "52": {
+      "cwe": [
+        "158",
+        "172",
+        "173",
+        "20",
+        "697",
+        "707",
+        "74"
+      ],
+      "name": "Embedding NULL Bytes",
+      "techniques": []
+    },
+    "520": {
+      "cwe": [],
+      "name": "Counterfeit Hardware Component Inserted During Product Assembly",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "521": {
+      "cwe": [],
+      "name": "Hardware Design Specifications Are Altered",
+      "techniques": []
+    },
+    "522": {
+      "cwe": [],
+      "name": "Malicious Hardware Component Replacement",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "523": {
+      "cwe": [],
+      "name": "Malicious Software Implanted",
+      "techniques": [
+        "T1195.002"
+      ]
+    },
+    "524": {
+      "cwe": [],
+      "name": "Rogue Integration Procedures",
+      "techniques": []
+    },
+    "528": {
+      "cwe": [
+        "770"
+      ],
+      "name": "XML Flood",
+      "techniques": [
+        "T1498.001",
+        "T1499.002"
+      ]
+    },
+    "529": {
+      "cwe": [],
+      "name": "Malware-Directed Internal Reconnaissance",
+      "techniques": []
+    },
+    "53": {
+      "cwe": [
+        "158",
+        "172",
+        "173",
+        "20",
+        "697",
+        "707",
+        "74"
+      ],
+      "name": "Postfix, Null Terminate, and Backslash",
+      "techniques": []
+    },
+    "530": {
+      "cwe": [],
+      "name": "Provide Counterfeit Component",
+      "techniques": []
+    },
+    "531": {
+      "cwe": [],
+      "name": "Hardware Component Substitution",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "532": {
+      "cwe": [],
+      "name": "Altered Installed BIOS",
+      "techniques": [
+        "T1495",
+        "T1542.001"
+      ]
+    },
+    "533": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Malicious Manual Software Update",
+      "techniques": []
+    },
+    "534": {
+      "cwe": [],
+      "name": "Malicious Hardware Update",
+      "techniques": []
+    },
+    "535": {
+      "cwe": [],
+      "name": "Malicious Gray Market Hardware",
+      "techniques": []
+    },
+    "536": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Data Injected During Configuration",
+      "techniques": []
+    },
+    "537": {
+      "cwe": [],
+      "name": "Infiltration of Hardware Development Environment",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "538": {
+      "cwe": [
+        "494",
+        "829"
+      ],
+      "name": "Open-Source Library Manipulation",
+      "techniques": [
+        "T1195.001"
+      ]
+    },
+    "539": {
+      "cwe": [],
+      "name": "ASIC With Malicious Functionality",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "54": {
+      "cwe": [
+        "209"
+      ],
+      "name": "Query System for Information",
+      "techniques": []
+    },
+    "540": {
+      "cwe": [
+        "125"
+      ],
+      "name": "Overread Buffers",
+      "techniques": []
+    },
+    "541": {
+      "cwe": [
+        "204",
+        "205",
+        "208"
+      ],
+      "name": "Application Fingerprinting",
+      "techniques": [
+        "T1592.002"
+      ]
+    },
+    "542": {
+      "cwe": [],
+      "name": "Targeted Malware",
+      "techniques": [
+        "T1027",
+        "T1587.001"
+      ]
+    },
+    "543": {
+      "cwe": [],
+      "name": "Counterfeit Websites",
+      "techniques": [
+        "T1036.005"
+      ]
+    },
+    "544": {
+      "cwe": [],
+      "name": "Counterfeit Organizations",
+      "techniques": []
+    },
+    "545": {
+      "cwe": [
+        "1239",
+        "1243",
+        "1258",
+        "1266",
+        "1272",
+        "1278",
+        "1323",
+        "1330"
+      ],
+      "name": "Pull Data from System Resources",
+      "techniques": [
+        "T1005",
+        "T1555.001"
+      ]
+    },
+    "546": {
+      "cwe": [
+        "1266",
+        "1272",
+        "284"
+      ],
+      "name": "Incomplete Data Deletion in a Multi-Tenant Environment",
+      "techniques": []
+    },
+    "547": {
+      "cwe": [],
+      "name": "Physical Destruction of Device or Component",
+      "techniques": []
+    },
+    "548": {
+      "cwe": [],
+      "name": "Contaminate Resource",
+      "techniques": []
+    },
+    "549": {
+      "cwe": [
+        "829"
+      ],
+      "name": "Local Execution of Code",
+      "techniques": []
+    },
+    "55": {
+      "cwe": [
+        "261",
+        "262",
+        "263",
+        "308",
+        "309",
+        "521",
+        "654",
+        "916"
+      ],
+      "name": "Rainbow Table Password Cracking",
+      "techniques": [
+        "T1110.002"
+      ]
+    },
+    "550": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Install New Service",
+      "techniques": [
+        "T1543"
+      ]
+    },
+    "551": {
+      "cwe": [
+        "284",
+        "522"
+      ],
+      "name": "Modify Existing Service",
+      "techniques": [
+        "T1543"
+      ]
+    },
+    "552": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Install Rootkit ",
+      "techniques": [
+        "T1014",
+        "T1542.003",
+        "T1547.006"
+      ]
+    },
+    "554": {
+      "cwe": [
+        "1299",
+        "424"
+      ],
+      "name": "Functionality Bypass",
+      "techniques": []
+    },
+    "555": {
+      "cwe": [
+        "262",
+        "263",
+        "294",
+        "308",
+        "309",
+        "521",
+        "522"
+      ],
+      "name": "Remote Services with Stolen Credentials",
+      "techniques": [
+        "T1021",
+        "T1114.002",
+        "T1133"
+      ]
+    },
+    "556": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Replace File Extension Handlers",
+      "techniques": [
+        "T1546.001"
+      ]
+    },
+    "558": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Replace Trusted Executable",
+      "techniques": [
+        "T1505.005",
+        "T1546.008"
+      ]
+    },
+    "559": {
+      "cwe": [],
+      "name": "Orbital Jamming",
+      "techniques": []
+    },
+    "560": {
+      "cwe": [
+        "1273",
+        "262",
+        "263",
+        "307",
+        "308",
+        "309",
+        "522",
+        "654"
+      ],
+      "name": "Use of Known Domain Credentials",
+      "techniques": [
+        "T1078"
+      ]
+    },
+    "561": {
+      "cwe": [
+        "262",
+        "263",
+        "294",
+        "308",
+        "309",
+        "521",
+        "522"
+      ],
+      "name": "Windows Admin Shares with Stolen Credentials",
+      "techniques": [
+        "T1021.002"
+      ]
+    },
+    "562": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Modify Shared File",
+      "techniques": [
+        "T1080"
+      ]
+    },
+    "563": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Add Malicious File to Shared Webroot",
+      "techniques": []
+    },
+    "564": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Run Software at Logon",
+      "techniques": [
+        "T1037",
+        "T1543.001",
+        "T1543.004",
+        "T1547"
+      ]
+    },
+    "565": {
+      "cwe": [
+        "262",
+        "263",
+        "307",
+        "308",
+        "309",
+        "521",
+        "654"
+      ],
+      "name": "Password Spraying",
+      "techniques": [
+        "T1110.003"
+      ]
+    },
+    "568": {
+      "cwe": [],
+      "name": "Capture Credentials via Keylogger",
+      "techniques": [
+        "T1056.001"
+      ]
+    },
+    "569": {
+      "cwe": [],
+      "name": "Collect Data as Provided by Users",
+      "techniques": [
+        "T1056"
+      ]
+    },
+    "57": {
+      "cwe": [
+        "287",
+        "300",
+        "693"
+      ],
+      "name": "Utilizing REST's Trust in the System Resource to Obtain Sensitive Data",
+      "techniques": [
+        "T1040"
+      ]
+    },
+    "571": {
+      "cwe": [],
+      "name": "Block Logging to Central Repository",
+      "techniques": [
+        "T1562.002",
+        "T1562.006",
+        "T1562.008"
+      ]
+    },
+    "572": {
+      "cwe": [],
+      "name": "Artificially Inflate File Sizes",
+      "techniques": [
+        "T1027.001"
+      ]
+    },
+    "573": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Process Footprinting",
+      "techniques": [
+        "T1057"
+      ]
+    },
+    "574": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Services Footprinting",
+      "techniques": [
+        "T1007"
+      ]
+    },
+    "575": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Account Footprinting",
+      "techniques": [
+        "T1087"
+      ]
+    },
+    "576": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Group Permission Footprinting",
+      "techniques": [
+        "T1069",
+        "T1615"
+      ]
+    },
+    "577": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Owner Footprinting",
+      "techniques": [
+        "T1033"
+      ]
+    },
+    "578": {
+      "cwe": [
+        "284"
+      ],
+      "name": "Disable Security Software",
+      "techniques": [
+        "T1556.006",
+        "T1562.001",
+        "T1562.002",
+        "T1562.004",
+        "T1562.007",
+        "T1562.008",
+        "T1562.009"
+      ]
+    },
+    "579": {
+      "cwe": [
+        "15"
+      ],
+      "name": "Replace Winlogon Helper DLL",
+      "techniques": [
+        "T1547.004"
+      ]
+    },
+    "58": {
+      "cwe": [
+        "267",
+        "269"
+      ],
+      "name": "Restful Privilege Elevation",
+      "techniques": []
+    },
+    "580": {
+      "cwe": [
+        "204",
+        "205",
+        "208"
+      ],
+      "name": "System Footprinting",
+      "techniques": [
+        "T1082"
+      ]
+    },
+    "581": {
+      "cwe": [],
+      "name": "Security Software Footprinting",
+      "techniques": [
+        "T1518.001"
+      ]
+    },
+    "582": {
+      "cwe": [],
+      "name": "Route Disabling",
+      "techniques": []
+    },
+    "583": {
+      "cwe": [],
+      "name": "Disabling Network Hardware",
+      "techniques": []
+    },
+    "584": {
+      "cwe": [],
+      "name": "BGP Route Disabling",
+      "techniques": []
+    },
+    "585": {
+      "cwe": [],
+      "name": "DNS Domain Seizure",
+      "techniques": []
+    },
+    "586": {
+      "cwe": [
+        "502"
+      ],
+      "name": "Object Injection",
+      "techniques": []
+    },
+    "587": {
+      "cwe": [
+        "1021"
+      ],
+      "name": "Cross Frame Scripting (XFS)",
+      "techniques": []
+    },
+    "588": {
+      "cwe": [
+        "20",
+        "79",
+        "83"
+      ],
+      "name": "DOM-Based XSS",
+      "techniques": []
+    },
+    "589": {
+      "cwe": [
+        "300"
+      ],
+      "name": "DNS Blocking",
+      "techniques": []
+    },
+    "59": {
+      "cwe": [
+        "200",
+        "285",
+        "290",
+        "330",
+        "331",
+        "346",
+        "384",
+        "488",
+        "539",
+        "6",
+        "693"
+      ],
+      "name": "Session Credential Falsification through Prediction",
+      "techniques": []
+    },
+    "590": {
+      "cwe": [
+        "300"
+      ],
+      "name": "IP Address Blocking",
+      "techniques": []
+    },
+    "591": {
+      "cwe": [
+        "79"
+      ],
+      "name": "Reflected XSS",
+      "techniques": []
+    },
+    "592": {
+      "cwe": [
+        "79"
+      ],
+      "name": "Stored XSS",
+      "techniques": []
+    },
+    "593": {
+      "cwe": [
+        "287"
+      ],
+      "name": "Session Hijacking",
+      "techniques": [
+        "T1185",
+        "T1550.001",
+        "T1563"
+      ]
+    },
+    "594": {
+      "cwe": [
+        "940"
+      ],
+      "name": "Traffic Injection",
+      "techniques": []
+    },
+    "595": {
+      "cwe": [
+        "940"
+      ],
+      "name": "Connection Reset",
+      "techniques": []
+    },
+    "596": {
+      "cwe": [
+        "940"
+      ],
+      "name": "TCP RST Injection",
+      "techniques": []
+    },
+    "597": {
+      "cwe": [
+        "36"
+      ],
+      "name": "Absolute Path Traversal",
+      "techniques": []
+    },
+    "598": {
+      "cwe": [],
+      "name": "DNS Spoofing",
+      "techniques": []
+    },
+    "599": {
+      "cwe": [],
+      "name": "Terrestrial Jamming",
+      "techniques": []
+    },
+    "6": {
+      "cwe": [
+        "146",
+        "184",
+        "185",
+        "697",
+        "74",
+        "78"
+      ],
+      "name": "Argument Injection",
+      "techniques": []
+    },
+    "60": {
+      "cwe": [
+        "200",
+        "285",
+        "290",
+        "294",
+        "346",
+        "384",
+        "488",
+        "539",
+        "664",
+        "732"
+      ],
+      "name": "Reusing Session IDs (aka Session Replay)",
+      "techniques": [
+        "T1134.001",
+        "T1550.004"
+      ]
+    },
+    "600": {
+      "cwe": [
+        "262",
+        "263",
+        "307",
+        "308",
+        "309",
+        "522",
+        "654"
+      ],
+      "name": "Credential Stuffing",
+      "techniques": [
+        "T1110.004"
+      ]
+    },
+    "601": {
+      "cwe": [],
+      "name": "Jamming",
+      "techniques": []
+    },
+    "603": {
+      "cwe": [],
+      "name": "Blockage",
+      "techniques": []
+    },
+    "604": {
+      "cwe": [],
+      "name": "Wi-Fi Jamming",
+      "techniques": []
+    },
+    "605": {
+      "cwe": [],
+      "name": "Cellular Jamming",
+      "techniques": []
+    },
+    "606": {
+      "cwe": [
+        "757"
+      ],
+      "name": "Weakening of Cellular Encryption",
+      "techniques": []
+    },
+    "607": {
+      "cwe": [],
+      "name": "Obstruction",
+      "techniques": []
+    },
+    "608": {
+      "cwe": [
+        "327"
+      ],
+      "name": "Cryptanalysis of Cellular Encryption",
+      "techniques": []
+    },
+    "609": {
+      "cwe": [
+        "311"
+      ],
+      "name": "Cellular Traffic Intercept",
+      "techniques": [
+        "T1111"
+      ]
+    },
+    "61": {
+      "cwe": [
+        "384",
+        "664",
+        "732"
+      ],
+      "name": "Session Fixation",
+      "techniques": []
+    },
+    "610": {
+      "cwe": [],
+      "name": "Cellular Data Injection",
+      "techniques": []
+    },
+    "611": {
+      "cwe": [],
+      "name": "BitSquatting",
+      "techniques": []
+    },
+    "612": {
+      "cwe": [
+        "201",
+        "300"
+      ],
+      "name": "WiFi MAC Address Tracking",
+      "techniques": []
+    },
+    "613": {
+      "cwe": [
+        "201",
+        "300"
+      ],
+      "name": "WiFi SSID Tracking",
+      "techniques": []
+    },
+    "614": {
+      "cwe": [
+        "327"
+      ],
+      "name": "Rooting SIM Cards",
+      "techniques": []
+    },
+    "615": {
+      "cwe": [
+        "300"
+      ],
+      "name": "Evil Twin Wi-Fi Attack",
+      "techniques": []
+    },
+    "616": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Establish Rogue Location",
+      "techniques": [
+        "T1036.005"
+      ]
+    },
+    "617": {
+      "cwe": [],
+      "name": "Cellular Rogue Base Station",
+      "techniques": []
+    },
+    "618": {
+      "cwe": [
+        "201"
+      ],
+      "name": "Cellular Broadcast Message Request",
+      "techniques": []
+    },
+    "619": {
+      "cwe": [
+        "201"
+      ],
+      "name": "Signal Strength Tracking",
+      "techniques": []
+    },
+    "62": {
+      "cwe": [
+        "1275",
+        "306",
+        "352",
+        "664",
+        "732"
+      ],
+      "name": "Cross Site Request Forgery",
+      "techniques": []
+    },
+    "620": {
+      "cwe": [
+        "757"
+      ],
+      "name": "Drop Encryption Level",
+      "techniques": [
+        "T1600"
+      ]
+    },
+    "621": {
+      "cwe": [
+        "201"
+      ],
+      "name": "Analysis of Packet Timing and Sizes",
+      "techniques": []
+    },
+    "622": {
+      "cwe": [
+        "201"
+      ],
+      "name": "Electromagnetic Side-Channel Attack",
+      "techniques": []
+    },
+    "623": {
+      "cwe": [
+        "201"
+      ],
+      "name": "Compromising Emanations Attack",
+      "techniques": []
+    },
+    "624": {
+      "cwe": [
+        "1247",
+        "1248",
+        "1256",
+        "1319",
+        "1332",
+        "1334",
+        "1338",
+        "1351"
+      ],
+      "name": "Hardware Fault Injection",
+      "techniques": []
+    },
+    "625": {
+      "cwe": [
+        "1247",
+        "1248",
+        "1256",
+        "1319",
+        "1332",
+        "1334",
+        "1338",
+        "1351"
+      ],
+      "name": "Mobile Device Fault Injection",
+      "techniques": []
+    },
+    "626": {
+      "cwe": [],
+      "name": "Smudge Attack",
+      "techniques": []
+    },
+    "627": {
+      "cwe": [],
+      "name": "Counterfeit GPS Signals",
+      "techniques": []
+    },
+    "628": {
+      "cwe": [],
+      "name": "Carry-Off GPS Attack",
+      "techniques": []
+    },
+    "63": {
+      "cwe": [
+        "20",
+        "79"
+      ],
+      "name": "Cross-Site Scripting (XSS)",
+      "techniques": []
+    },
+    "630": {
+      "cwe": [],
+      "name": "TypoSquatting",
+      "techniques": []
+    },
+    "631": {
+      "cwe": [],
+      "name": "SoundSquatting",
+      "techniques": []
+    },
+    "632": {
+      "cwe": [
+        "1007"
+      ],
+      "name": "Homograph Attack via Homoglyphs",
+      "techniques": []
+    },
+    "633": {
+      "cwe": [
+        "1270",
+        "287"
+      ],
+      "name": "Token Impersonation",
+      "techniques": [
+        "T1134"
+      ]
+    },
+    "634": {
+      "cwe": [
+        "267"
+      ],
+      "name": "Probe Audio and Video Peripherals",
+      "techniques": [
+        "T1123",
+        "T1125"
+      ]
+    },
+    "635": {
+      "cwe": [
+        "162"
+      ],
+      "name": "Alternative Execution Due to Deceptive Filenames",
+      "techniques": [
+        "T1036.007"
+      ]
+    },
+    "636": {
+      "cwe": [
+        "506"
+      ],
+      "name": "Hiding Malicious Data or Code within Files",
+      "techniques": [
+        "T1001.002",
+        "T1027.003",
+        "T1027.004",
+        "T1218.001",
+        "T1221"
+      ]
+    },
+    "637": {
+      "cwe": [
+        "267"
+      ],
+      "name": "Collect Data from Clipboard",
+      "techniques": [
+        "T1115"
+      ]
+    },
+    "638": {
+      "cwe": [],
+      "name": "Altered Component Firmware",
+      "techniques": [
+        "T1542.002"
+      ]
+    },
+    "639": {
+      "cwe": [
+        "552"
+      ],
+      "name": "Probe System Files",
+      "techniques": [
+        "T1039",
+        "T1552.001",
+        "T1552.003",
+        "T1552.004",
+        "T1552.006"
+      ]
+    },
+    "64": {
+      "cwe": [
+        "172",
+        "173",
+        "177",
+        "20",
+        "22",
+        "697",
+        "707",
+        "73",
+        "74"
+      ],
+      "name": "Using Slashes and URL Encoding Combined to Bypass Validation Logic",
+      "techniques": []
+    },
+    "640": {
+      "cwe": [
+        "114",
+        "829"
+      ],
+      "name": "Inclusion of Code in Existing Process",
+      "techniques": [
+        "T1505.005",
+        "T1574.006",
+        "T1574.013",
+        "T1620"
+      ]
+    },
+    "641": {
+      "cwe": [
+        "706"
+      ],
+      "name": "DLL Side-Loading",
+      "techniques": [
+        "T1574.002"
+      ]
+    },
+    "642": {
+      "cwe": [
+        "732"
+      ],
+      "name": "Replace Binaries",
+      "techniques": [
+        "T1505.005",
+        "T1554",
+        "T1574.005"
+      ]
+    },
+    "643": {
+      "cwe": [
+        "200",
+        "267"
+      ],
+      "name": "Identify Shared Files/Directories on System",
+      "techniques": [
+        "T1135"
+      ]
+    },
+    "644": {
+      "cwe": [
+        "294",
+        "308",
+        "522",
+        "836"
+      ],
+      "name": "Use of Captured Hashes (Pass The Hash)",
+      "techniques": [
+        "T1550.002"
+      ]
+    },
+    "645": {
+      "cwe": [
+        "294",
+        "308",
+        "522"
+      ],
+      "name": "Use of Captured Tickets (Pass The Ticket)",
+      "techniques": [
+        "T1550.003"
+      ]
+    },
+    "646": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Peripheral Footprinting",
+      "techniques": [
+        "T1120"
+      ]
+    },
+    "647": {
+      "cwe": [
+        "285"
+      ],
+      "name": "Collect Data from Registries",
+      "techniques": [
+        "T1005",
+        "T1012",
+        "T1552.002"
+      ]
+    },
+    "648": {
+      "cwe": [
+        "267"
+      ],
+      "name": "Collect Data from Screen Capture",
+      "techniques": [
+        "T1113",
+        "T1513"
+      ]
+    },
+    "649": {
+      "cwe": [
+        "46"
+      ],
+      "name": "Adding a Space to a File Extension",
+      "techniques": [
+        "T1036.006"
+      ]
+    },
+    "65": {
+      "cwe": [
+        "311",
+        "318",
+        "319",
+        "693"
+      ],
+      "name": "Sniff Application Code",
+      "techniques": [
+        "T1040"
+      ]
+    },
+    "650": {
+      "cwe": [
+        "287",
+        "553"
+      ],
+      "name": "Upload a Web Shell to a Web Server",
+      "techniques": [
+        "T1505.003"
+      ]
+    },
+    "651": {
+      "cwe": [
+        "200"
+      ],
+      "name": "Eavesdropping",
+      "techniques": [
+        "T1111"
+      ]
+    },
+    "652": {
+      "cwe": [
+        "262",
+        "263",
+        "294",
+        "307",
+        "308",
+        "309",
+        "522",
+        "654",
+        "836"
+      ],
+      "name": "Use of Known Kerberos Credentials",
+      "techniques": [
+        "T1558"
+      ]
+    },
+    "653": {
+      "cwe": [
+        "262",
+        "263",
+        "307",
+        "308",
+        "309",
+        "522",
+        "654"
+      ],
+      "name": "Use of Known Operating System Credentials",
+      "techniques": []
+    },
+    "654": {
+      "cwe": [
+        "1021"
+      ],
+      "name": "Credential Prompt Impersonation",
+      "techniques": [
+        "T1056",
+        "T1548.004"
+      ]
+    },
+    "655": {
+      "cwe": [],
+      "name": "Avoid Security Tool Identification by Adding Data",
+      "techniques": [
+        "T1027.001"
+      ]
+    },
+    "656": {
+      "cwe": [],
+      "name": "Voice Phishing",
+      "techniques": []
+    },
+    "657": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Malicious Automated Software Update via Spoofing",
+      "techniques": [
+        "T1072"
+      ]
+    },
+    "66": {
+      "cwe": [
+        "1286",
+        "89"
+      ],
+      "name": "SQL Injection",
+      "techniques": []
+    },
+    "660": {
+      "cwe": [
+        "829"
+      ],
+      "name": "Root/Jailbreak Detection Evasion via Hooking",
+      "techniques": [
+        "T1055"
+      ]
+    },
+    "661": {
+      "cwe": [
+        "489"
+      ],
+      "name": "Root/Jailbreak Detection Evasion via Debugging",
+      "techniques": []
+    },
+    "662": {
+      "cwe": [
+        "300",
+        "494"
+      ],
+      "name": "Adversary in the Browser (AiTB)",
+      "techniques": [
+        "T1185"
+      ]
+    },
+    "663": {
+      "cwe": [
+        "1037",
+        "1264",
+        "1303"
+      ],
+      "name": "Exploitation of Transient Instruction Execution",
+      "techniques": []
+    },
+    "664": {
+      "cwe": [
+        "20",
+        "918"
+      ],
+      "name": "Server Side Request Forgery",
+      "techniques": []
+    },
+    "665": {
+      "cwe": [
+        "1188",
+        "288",
+        "345",
+        "353",
+        "862"
+      ],
+      "name": "Exploitation of Thunderbolt Protection Flaws",
+      "techniques": [
+        "T1211",
+        "T1542.002",
+        "T1556"
+      ]
+    },
+    "666": {
+      "cwe": [
+        "404"
+      ],
+      "name": "BlueSmacking",
+      "techniques": [
+        "T1498.001",
+        "T1499.001"
+      ]
+    },
+    "667": {
+      "cwe": [
+        "290"
+      ],
+      "name": "Bluetooth Impersonation AttackS (BIAS)",
+      "techniques": []
+    },
+    "668": {
+      "cwe": [
+        "285",
+        "425",
+        "693"
+      ],
+      "name": "Key Negotiation of Bluetooth Attack (KNOB)",
+      "techniques": [
+        "T1565.002"
+      ]
+    },
+    "669": {
+      "cwe": [],
+      "name": "Alteration of a Software Update",
+      "techniques": [
+        "T1195.002"
+      ]
+    },
+    "67": {
+      "cwe": [
+        "120",
+        "134",
+        "20",
+        "680",
+        "697",
+        "74"
+      ],
+      "name": "String Format Overflow in syslog()",
+      "techniques": []
+    },
+    "670": {
+      "cwe": [],
+      "name": "Software Development Tools Maliciously Altered",
+      "techniques": [
+        "T1127",
+        "T1195.001"
+      ]
+    },
+    "671": {
+      "cwe": [],
+      "name": "Requirements for ASIC Functionality Maliciously Altered",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "672": {
+      "cwe": [],
+      "name": "Malicious Code Implanted During Chip Programming",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "673": {
+      "cwe": [],
+      "name": "Developer Signing Maliciously Altered Software",
+      "techniques": [
+        "T1195.002"
+      ]
+    },
+    "674": {
+      "cwe": [],
+      "name": "Design for FPGA Maliciously Altered",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "675": {
+      "cwe": [
+        "1266"
+      ],
+      "name": "Retrieve Data from Decommissioned Devices",
+      "techniques": [
+        "T1052"
+      ]
+    },
+    "676": {
+      "cwe": [
+        "1286",
+        "943"
+      ],
+      "name": "NoSQL Injection",
+      "techniques": []
+    },
+    "677": {
+      "cwe": [],
+      "name": "Server Motherboard Compromise",
+      "techniques": [
+        "T1195.003"
+      ]
+    },
+    "678": {
+      "cwe": [],
+      "name": "System Build Data Maliciously Altered",
+      "techniques": [
+        "T1195.002"
+      ]
+    },
+    "679": {
+      "cwe": [
+        "1222",
+        "1252",
+        "1257",
+        "1260",
+        "1274",
+        "1282",
+        "1312",
+        "1316",
+        "1326"
+      ],
+      "name": "Exploitation of Improperly Configured or Implemented Memory Protections",
+      "techniques": []
+    },
+    "68": {
+      "cwe": [
+        "1326",
+        "325",
+        "328"
+      ],
+      "name": "Subvert Code-signing Facilities",
+      "techniques": [
+        "T1553.002"
+      ]
+    },
+    "680": {
+      "cwe": [
+        "1224",
+        "1231",
+        "1233",
+        "1262",
+        "1283"
+      ],
+      "name": "Exploitation of Improperly Controlled Registers",
+      "techniques": []
+    },
+    "681": {
+      "cwe": [
+        "1259",
+        "1267",
+        "1270",
+        "1294",
+        "1302"
+      ],
+      "name": "Exploitation of Improperly Controlled Hardware Security Identifiers",
+      "techniques": []
+    },
+    "682": {
+      "cwe": [
+        "1277",
+        "1310"
+      ],
+      "name": "Exploitation of Firmware or ROM Code with Unpatchable Vulnerabilities",
+      "techniques": []
+    },
+    "69": {
+      "cwe": [
+        "15",
+        "250"
+      ],
+      "name": "Target Programs with Elevated Privileges",
+      "techniques": []
+    },
+    "690": {
+      "cwe": [],
+      "name": "Metadata Spoofing",
+      "techniques": []
+    },
+    "691": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Spoof Open-Source Software Metadata",
+      "techniques": [
+        "T1195.001",
+        "T1195.002"
+      ]
+    },
+    "692": {
+      "cwe": [
+        "494"
+      ],
+      "name": "Spoof Version Control System Commit Metadata",
+      "techniques": []
+    },
+    "693": {
+      "cwe": [
+        "494"
+      ],
+      "name": "StarJacking",
+      "techniques": []
+    },
+    "694": {
+      "cwe": [
+        "497"
+      ],
+      "name": "System Location Discovery",
+      "techniques": [
+        "T1614"
+      ]
+    },
+    "695": {
+      "cwe": [
+        "494",
+        "829"
+      ],
+      "name": "Repo Jacking",
+      "techniques": [
+        "T1195.001"
+      ]
+    },
+    "696": {
+      "cwe": [
+        "1342"
+      ],
+      "name": "Load Value Injection",
+      "techniques": []
+    },
+    "697": {
+      "cwe": [
+        "923"
+      ],
+      "name": "DHCP Spoofing",
+      "techniques": [
+        "T1557.003"
+      ]
+    },
+    "698": {
+      "cwe": [
+        "507",
+        "829"
+      ],
+      "name": "Install Malicious Extension",
+      "techniques": [
+        "T1176",
+        "T1505.004"
+      ]
+    },
+    "699": {
+      "cwe": [
+        "1300"
+      ],
+      "name": "Eavesdropping on a Monitor",
+      "techniques": []
+    },
+    "7": {
+      "cwe": [
+        "20",
+        "209",
+        "697",
+        "707",
+        "74",
+        "89"
+      ],
+      "name": "Blind SQL Injection",
+      "techniques": []
+    },
+    "70": {
+      "cwe": [
+        "262",
+        "263",
+        "308",
+        "309",
+        "521",
+        "654",
+        "798"
+      ],
+      "name": "Try Common or Default Usernames and Passwords",
+      "techniques": [
+        "T1078.001"
+      ]
+    },
+    "700": {
+      "cwe": [],
+      "name": "Network Boundary Bridging",
+      "techniques": [
+        "T1599"
+      ]
+    },
+    "701": {
+      "cwe": [
+        "294",
+        "345"
+      ],
+      "name": "Browser in the Middle (BiTM)",
+      "techniques": []
+    },
+    "702": {
+      "cwe": [
+        "1296"
+      ],
+      "name": "Exploiting Incorrect Chaining or Granularity of Hardware Debug Components",
+      "techniques": []
+    },
+    "71": {
+      "cwe": [
+        "172",
+        "173",
+        "176",
+        "179",
+        "180",
+        "183",
+        "184",
+        "20",
+        "692",
+        "697",
+        "74"
+      ],
+      "name": "Using Unicode Encoding to Bypass Validation Logic",
+      "techniques": []
+    },
+    "72": {
+      "cwe": [
+        "172",
+        "173",
+        "177",
+        "20",
+        "73",
+        "74"
+      ],
+      "name": "URL Encoding",
+      "techniques": []
+    },
+    "73": {
+      "cwe": [
+        "116",
+        "184",
+        "20",
+        "348",
+        "350",
+        "697",
+        "86",
+        "96"
+      ],
+      "name": "User-Controlled Filename",
+      "techniques": []
+    },
+    "74": {
+      "cwe": [
+        "1245",
+        "1253",
+        "1265",
+        "1271",
+        "315",
+        "353",
+        "372",
+        "693"
+      ],
+      "name": "Manipulating State",
+      "techniques": []
+    },
+    "75": {
+      "cwe": [
+        "346",
+        "349",
+        "353",
+        "354",
+        "77",
+        "99"
+      ],
+      "name": "Manipulating Writeable Configuration Files",
+      "techniques": []
+    },
+    "76": {
+      "cwe": [
+        "15",
+        "22",
+        "23",
+        "272",
+        "285",
+        "346",
+        "348",
+        "59",
+        "73",
+        "74",
+        "77"
+      ],
+      "name": "Manipulating Web Input to File System Calls",
+      "techniques": []
+    },
+    "77": {
+      "cwe": [
+        "1321",
+        "15",
+        "285",
+        "302",
+        "473",
+        "94",
+        "96"
+      ],
+      "name": "Manipulating User-Controlled Variables",
+      "techniques": []
+    },
+    "78": {
+      "cwe": [
+        "172",
+        "173",
+        "180",
+        "181",
+        "20",
+        "22",
+        "697",
+        "707",
+        "73",
+        "74"
+      ],
+      "name": "Using Escaped Slashes in Alternate Encoding",
+      "techniques": []
+    },
+    "79": {
+      "cwe": [
+        "173",
+        "180",
+        "181",
+        "185",
+        "20",
+        "200",
+        "22",
+        "697",
+        "707",
+        "73",
+        "74"
+      ],
+      "name": "Using Slashes in Alternate Encoding",
+      "techniques": []
+    },
+    "8": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "20",
+        "680",
+        "697",
+        "733",
+        "74"
+      ],
+      "name": "Buffer Overflow in an API Call",
+      "techniques": []
+    },
+    "80": {
+      "cwe": [
+        "172",
+        "173",
+        "180",
+        "181",
+        "20",
+        "692",
+        "697",
+        "73",
+        "74"
+      ],
+      "name": "Using UTF-8 Encoding to Bypass Validation Logic",
+      "techniques": []
+    },
+    "81": {
+      "cwe": [
+        "116",
+        "117",
+        "150",
+        "20",
+        "221",
+        "276",
+        "279",
+        "75",
+        "93",
+        "96"
+      ],
+      "name": "Web Server Logs Tampering",
+      "techniques": []
+    },
+    "83": {
+      "cwe": [
+        "20",
+        "707",
+        "74",
+        "91"
+      ],
+      "name": "XPath Injection",
+      "techniques": []
+    },
+    "84": {
+      "cwe": [
+        "707",
+        "74"
+      ],
+      "name": "XQuery Injection",
+      "techniques": []
+    },
+    "85": {
+      "cwe": [
+        "113",
+        "116",
+        "184",
+        "20",
+        "348",
+        "692",
+        "79",
+        "86",
+        "96"
+      ],
+      "name": "AJAX Footprinting",
+      "techniques": []
+    },
+    "86": {
+      "cwe": [
+        "80"
+      ],
+      "name": "XSS Through HTTP Headers",
+      "techniques": []
+    },
+    "87": {
+      "cwe": [
+        "285",
+        "425",
+        "693"
+      ],
+      "name": "Forceful Browsing",
+      "techniques": []
+    },
+    "88": {
+      "cwe": [
+        "20",
+        "697",
+        "78",
+        "88"
+      ],
+      "name": "OS Command Injection",
+      "techniques": []
+    },
+    "89": {
+      "cwe": [
+        "346",
+        "350"
+      ],
+      "name": "Pharming",
+      "techniques": []
+    },
+    "9": {
+      "cwe": [
+        "118",
+        "119",
+        "120",
+        "20",
+        "680",
+        "697",
+        "733",
+        "74"
+      ],
+      "name": "Buffer Overflow in Local Command-Line Utilities",
+      "techniques": []
+    },
+    "90": {
+      "cwe": [
+        "301",
+        "303"
+      ],
+      "name": "Reflection Attack in Authentication Protocol",
+      "techniques": []
+    },
+    "92": {
+      "cwe": [
+        "120",
+        "122",
+        "128",
+        "190",
+        "196",
+        "680",
+        "697"
+      ],
+      "name": "Forced Integer Overflow",
+      "techniques": []
+    },
+    "93": {
+      "cwe": [
+        "117",
+        "150",
+        "75"
+      ],
+      "name": "Log Injection-Tampering-Forging",
+      "techniques": []
+    },
+    "94": {
+      "cwe": [
+        "287",
+        "290",
+        "294",
+        "300",
+        "593"
+      ],
+      "name": "Adversary in the Middle (AiTM)",
+      "techniques": [
+        "T1557"
+      ]
+    },
+    "95": {
+      "cwe": [
+        "538"
+      ],
+      "name": "WSDL Scanning",
+      "techniques": []
+    },
+    "96": {
+      "cwe": [
+        "589"
+      ],
+      "name": "Block Access to Libraries",
+      "techniques": []
+    },
+    "97": {
+      "cwe": [
+        "1204",
+        "1240",
+        "1241",
+        "1279",
+        "327"
+      ],
+      "name": "Cryptanalysis",
+      "techniques": []
+    },
+    "98": {
+      "cwe": [
+        "451"
+      ],
+      "name": "Phishing",
+      "techniques": [
+        "T1566",
+        "T1598"
+      ]
+    }
+  },
+  "tactics": [
+    "reconnaissance",
+    "resource-development",
+    "initial-access",
+    "execution",
+    "persistence",
+    "privilege-escalation",
+    "stealth",
+    "defense-impairment",
+    "credential-access",
+    "discovery",
+    "lateral-movement",
+    "collection",
+    "command-and-control",
+    "exfiltration",
+    "impact"
+  ],
+  "techniques": {
+    "T1001": {
+      "name": "Data Obfuscation",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1001.001": {
+      "name": "Junk Data",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1001.002": {
+      "name": "Steganography",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1001.003": {
+      "name": "Protocol or Service Impersonation",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1003": {
+      "name": "OS Credential Dumping",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.001": {
+      "name": "LSASS Memory",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.002": {
+      "name": "Security Account Manager",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.003": {
+      "name": "NTDS",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.004": {
+      "name": "LSA Secrets",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.005": {
+      "name": "Cached Domain Credentials",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.006": {
+      "name": "DCSync",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.007": {
+      "name": "Proc Filesystem",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1003.008": {
+      "name": "/etc/passwd and /etc/shadow",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1005": {
+      "name": "Data from Local System",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1006": {
+      "name": "Direct Volume Access",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1007": {
+      "name": "System Service Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1008": {
+      "name": "Fallback Channels",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1010": {
+      "name": "Application Window Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1011": {
+      "name": "Exfiltration Over Other Network Medium",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1011.001": {
+      "name": "Exfiltration Over Bluetooth",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1012": {
+      "name": "Query Registry",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1014": {
+      "name": "Rootkit",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1016": {
+      "name": "System Network Configuration Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1016.001": {
+      "name": "Internet Connection Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1016.002": {
+      "name": "Wi-Fi Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1018": {
+      "name": "Remote System Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1020": {
+      "name": "Automated Exfiltration",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1020.001": {
+      "name": "Traffic Duplication",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1021": {
+      "name": "Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.001": {
+      "name": "Remote Desktop Protocol",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.002": {
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.003": {
+      "name": "Distributed Component Object Model",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.004": {
+      "name": "SSH",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.005": {
+      "name": "VNC",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.006": {
+      "name": "Windows Remote Management",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.007": {
+      "name": "Cloud Services",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1021.008": {
+      "name": "Direct Cloud VM Connections",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1025": {
+      "name": "Data from Removable Media",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1027": {
+      "name": "Obfuscated Files or Information",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.001": {
+      "name": "Binary Padding",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.002": {
+      "name": "Software Packing",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.003": {
+      "name": "Steganography",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.004": {
+      "name": "Compile After Delivery",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.005": {
+      "name": "Indicator Removal from Tools",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.006": {
+      "name": "HTML Smuggling",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.007": {
+      "name": "Dynamic API Resolution",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.008": {
+      "name": "Stripped Payloads",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.009": {
+      "name": "Embedded Payloads",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.010": {
+      "name": "Command Obfuscation",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.011": {
+      "name": "Fileless Storage",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.012": {
+      "name": "LNK Icon Smuggling",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.013": {
+      "name": "Encrypted/Encoded File",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.014": {
+      "name": "Polymorphic Code",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.015": {
+      "name": "Compression",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.016": {
+      "name": "Junk Code Insertion",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.017": {
+      "name": "SVG Smuggling",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1027.018": {
+      "name": "Invisible Unicode",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1029": {
+      "name": "Scheduled Transfer",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1030": {
+      "name": "Data Transfer Size Limits",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1033": {
+      "name": "System Owner/User Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1036": {
+      "name": "Masquerading",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.001": {
+      "name": "Invalid Code Signature",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.002": {
+      "name": "Right-to-Left Override",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.003": {
+      "name": "Rename Legitimate Utilities",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.004": {
+      "name": "Masquerade Task or Service",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.005": {
+      "name": "Match Legitimate Resource Name or Location",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.006": {
+      "name": "Space after Filename",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.007": {
+      "name": "Double File Extension",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.008": {
+      "name": "Masquerade File Type",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.009": {
+      "name": "Break Process Trees",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.010": {
+      "name": "Masquerade Account Name",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.011": {
+      "name": "Overwrite Process Arguments",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1036.012": {
+      "name": "Browser Fingerprint",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1037": {
+      "name": "Boot or Logon Initialization Scripts",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1037.001": {
+      "name": "Logon Script (Windows)",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1037.002": {
+      "name": "Login Hook",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1037.003": {
+      "name": "Network Logon Script",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1037.004": {
+      "name": "RC Scripts",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1037.005": {
+      "name": "Startup Items",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1039": {
+      "name": "Data from Network Shared Drive",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1040": {
+      "name": "Network Sniffing",
+      "tactics": [
+        "credential-access",
+        "discovery"
+      ]
+    },
+    "T1041": {
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1046": {
+      "name": "Network Service Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1047": {
+      "name": "Windows Management Instrumentation",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1048": {
+      "name": "Exfiltration Over Alternative Protocol",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1048.001": {
+      "name": "Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1048.002": {
+      "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1048.003": {
+      "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1049": {
+      "name": "System Network Connections Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1052": {
+      "name": "Exfiltration Over Physical Medium",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1052.001": {
+      "name": "Exfiltration over USB",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1053": {
+      "name": "Scheduled Task/Job",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1053.002": {
+      "name": "At",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1053.003": {
+      "name": "Cron",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1053.005": {
+      "name": "Scheduled Task",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1053.006": {
+      "name": "Systemd Timers",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1053.007": {
+      "name": "Container Orchestration Job",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1055": {
+      "name": "Process Injection",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.001": {
+      "name": "Dynamic-link Library Injection",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.002": {
+      "name": "Portable Executable Injection",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.003": {
+      "name": "Thread Execution Hijacking",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.004": {
+      "name": "Asynchronous Procedure Call",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.005": {
+      "name": "Thread Local Storage",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.008": {
+      "name": "Ptrace System Calls",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.009": {
+      "name": "Proc Memory",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.011": {
+      "name": "Extra Window Memory Injection",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.012": {
+      "name": "Process Hollowing",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.013": {
+      "name": "Process Doppelg\u00e4nging",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.014": {
+      "name": "VDSO Hijacking",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1055.015": {
+      "name": "ListPlanting",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1056": {
+      "name": "Input Capture",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1056.001": {
+      "name": "Keylogging",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1056.002": {
+      "name": "GUI Input Capture",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1056.003": {
+      "name": "Web Portal Capture",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1056.004": {
+      "name": "Credential API Hooking",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1057": {
+      "name": "Process Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1059": {
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.001": {
+      "name": "PowerShell",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.002": {
+      "name": "AppleScript",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.003": {
+      "name": "Windows Command Shell",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.004": {
+      "name": "Unix Shell",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.005": {
+      "name": "Visual Basic",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.006": {
+      "name": "Python",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.007": {
+      "name": "JavaScript",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.008": {
+      "name": "Network Device CLI",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.009": {
+      "name": "Cloud API",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.010": {
+      "name": "AutoHotKey & AutoIT",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.011": {
+      "name": "Lua",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.012": {
+      "name": "Hypervisor CLI",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1059.013": {
+      "name": "Container CLI/API",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1068": {
+      "name": "Exploitation for Privilege Escalation",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1069": {
+      "name": "Permission Groups Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1069.001": {
+      "name": "Local Groups",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1069.002": {
+      "name": "Domain Groups",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1069.003": {
+      "name": "Cloud Groups",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1070": {
+      "name": "Indicator Removal",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.003": {
+      "name": "Clear Command History",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.004": {
+      "name": "File Deletion",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.005": {
+      "name": "Network Share Connection Removal",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.006": {
+      "name": "Timestomp",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.007": {
+      "name": "Clear Network Connection History and Configurations",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.008": {
+      "name": "Clear Mailbox Data",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.009": {
+      "name": "Clear Persistence",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1070.010": {
+      "name": "Relocate Malware",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1071": {
+      "name": "Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1071.001": {
+      "name": "Web Protocols",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1071.002": {
+      "name": "File Transfer Protocols",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1071.003": {
+      "name": "Mail Protocols",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1071.004": {
+      "name": "DNS",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1071.005": {
+      "name": "Publish/Subscribe Protocols",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1072": {
+      "name": "Software Deployment Tools",
+      "tactics": [
+        "execution",
+        "lateral-movement"
+      ]
+    },
+    "T1074": {
+      "name": "Data Staged",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1074.001": {
+      "name": "Local Data Staging",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1074.002": {
+      "name": "Remote Data Staging",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1078": {
+      "name": "Valid Accounts",
+      "tactics": [
+        "initial-access",
+        "persistence",
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1078.001": {
+      "name": "Default Accounts",
+      "tactics": [
+        "initial-access",
+        "persistence",
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1078.002": {
+      "name": "Domain Accounts",
+      "tactics": [
+        "initial-access",
+        "persistence",
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1078.003": {
+      "name": "Local Accounts",
+      "tactics": [
+        "initial-access",
+        "persistence",
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1078.004": {
+      "name": "Cloud Accounts",
+      "tactics": [
+        "initial-access",
+        "persistence",
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1080": {
+      "name": "Taint Shared Content",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1082": {
+      "name": "System Information Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1083": {
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1087": {
+      "name": "Account Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1087.001": {
+      "name": "Local Account",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1087.002": {
+      "name": "Domain Account",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1087.003": {
+      "name": "Email Account",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1087.004": {
+      "name": "Cloud Account",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1090": {
+      "name": "Proxy",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1090.001": {
+      "name": "Internal Proxy",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1090.002": {
+      "name": "External Proxy",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1090.003": {
+      "name": "Multi-hop Proxy",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1090.004": {
+      "name": "Domain Fronting",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1091": {
+      "name": "Replication Through Removable Media",
+      "tactics": [
+        "initial-access",
+        "lateral-movement"
+      ]
+    },
+    "T1092": {
+      "name": "Communication Through Removable Media",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1095": {
+      "name": "Non-Application Layer Protocol",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1098": {
+      "name": "Account Manipulation",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1098.001": {
+      "name": "Additional Cloud Credentials",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1098.002": {
+      "name": "Additional Email Delegate Permissions",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1098.003": {
+      "name": "Additional Cloud Roles",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1098.004": {
+      "name": "SSH Authorized Keys",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1098.005": {
+      "name": "Device Registration",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1098.006": {
+      "name": "Additional Container Cluster Roles",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1098.007": {
+      "name": "Additional Local or Domain Groups",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1102": {
+      "name": "Web Service",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1102.001": {
+      "name": "Dead Drop Resolver",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1102.002": {
+      "name": "Bidirectional Communication",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1102.003": {
+      "name": "One-Way Communication",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1104": {
+      "name": "Multi-Stage Channels",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1105": {
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1106": {
+      "name": "Native API",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1110": {
+      "name": "Brute Force",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1110.001": {
+      "name": "Password Guessing",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1110.002": {
+      "name": "Password Cracking",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1110.003": {
+      "name": "Password Spraying",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1110.004": {
+      "name": "Credential Stuffing",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1111": {
+      "name": "Multi-Factor Authentication Interception",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1112": {
+      "name": "Modify Registry",
+      "tactics": [
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1113": {
+      "name": "Screen Capture",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1114": {
+      "name": "Email Collection",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1114.001": {
+      "name": "Local Email Collection",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1114.002": {
+      "name": "Remote Email Collection",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1114.003": {
+      "name": "Email Forwarding Rule",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1115": {
+      "name": "Clipboard Data",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1119": {
+      "name": "Automated Collection",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1120": {
+      "name": "Peripheral Device Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1123": {
+      "name": "Audio Capture",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1124": {
+      "name": "System Time Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1125": {
+      "name": "Video Capture",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1127": {
+      "name": "Trusted Developer Utilities Proxy Execution",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1127.001": {
+      "name": "MSBuild",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1127.002": {
+      "name": "ClickOnce",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1127.003": {
+      "name": "JamPlus",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1129": {
+      "name": "Shared Modules",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1132": {
+      "name": "Data Encoding",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1132.001": {
+      "name": "Standard Encoding",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1132.002": {
+      "name": "Non-Standard Encoding",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1133": {
+      "name": "External Remote Services",
+      "tactics": [
+        "initial-access",
+        "persistence"
+      ]
+    },
+    "T1134": {
+      "name": "Access Token Manipulation",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1134.001": {
+      "name": "Token Impersonation/Theft",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1134.002": {
+      "name": "Create Process with Token",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1134.003": {
+      "name": "Make and Impersonate Token",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1134.004": {
+      "name": "Parent PID Spoofing",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1134.005": {
+      "name": "SID-History Injection",
+      "tactics": [
+        "privilege-escalation",
+        "stealth"
+      ]
+    },
+    "T1135": {
+      "name": "Network Share Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1136": {
+      "name": "Create Account",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1136.001": {
+      "name": "Local Account",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1136.002": {
+      "name": "Domain Account",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1136.003": {
+      "name": "Cloud Account",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1137": {
+      "name": "Office Application Startup",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1137.001": {
+      "name": "Office Template Macros",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1137.002": {
+      "name": "Office Test",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1137.003": {
+      "name": "Outlook Forms",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1137.004": {
+      "name": "Outlook Home Page",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1137.005": {
+      "name": "Outlook Rules",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1137.006": {
+      "name": "Add-ins",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1140": {
+      "name": "Deobfuscate/Decode Files or Information",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1176": {
+      "name": "Software Extensions",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1176.001": {
+      "name": "Browser Extensions",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1176.002": {
+      "name": "IDE Extensions",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1185": {
+      "name": "Browser Session Hijacking",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1187": {
+      "name": "Forced Authentication",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1189": {
+      "name": "Drive-by Compromise",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1190": {
+      "name": "Exploit Public-Facing Application",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1195": {
+      "name": "Supply Chain Compromise",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1195.001": {
+      "name": "Compromise Software Dependencies and Development Tools",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1195.002": {
+      "name": "Compromise Software Supply Chain",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1195.003": {
+      "name": "Compromise Hardware Supply Chain",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1197": {
+      "name": "BITS Jobs",
+      "tactics": [
+        "execution",
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1199": {
+      "name": "Trusted Relationship",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1200": {
+      "name": "Hardware Additions",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1201": {
+      "name": "Password Policy Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1202": {
+      "name": "Indirect Command Execution",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1203": {
+      "name": "Exploitation for Client Execution",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1204": {
+      "name": "User Execution",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1204.001": {
+      "name": "Malicious Link",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1204.002": {
+      "name": "Malicious File",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1204.003": {
+      "name": "Malicious Image",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1204.004": {
+      "name": "Malicious Copy and Paste",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1204.005": {
+      "name": "Malicious Library",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1205": {
+      "name": "Traffic Signaling",
+      "tactics": [
+        "command-and-control",
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1205.001": {
+      "name": "Port Knocking",
+      "tactics": [
+        "command-and-control",
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1205.002": {
+      "name": "Socket Filters",
+      "tactics": [
+        "command-and-control",
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1207": {
+      "name": "Rogue Domain Controller",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1210": {
+      "name": "Exploitation of Remote Services",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1211": {
+      "name": "Exploitation for Stealth",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1212": {
+      "name": "Exploitation for Credential Access",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1213": {
+      "name": "Data from Information Repositories",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1213.001": {
+      "name": "Confluence",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1213.002": {
+      "name": "Sharepoint",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1213.003": {
+      "name": "Code Repositories",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1213.004": {
+      "name": "Customer Relationship Management Software",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1213.005": {
+      "name": "Messaging Applications",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1213.006": {
+      "name": "Databases",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1216": {
+      "name": "System Script Proxy Execution",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1216.001": {
+      "name": "PubPrn",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1216.002": {
+      "name": "SyncAppvPublishingServer",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1217": {
+      "name": "Browser Information Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1218": {
+      "name": "System Binary Proxy Execution",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.001": {
+      "name": "Compiled HTML File",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.002": {
+      "name": "Control Panel",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.003": {
+      "name": "CMSTP",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.004": {
+      "name": "InstallUtil",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.005": {
+      "name": "Mshta",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.007": {
+      "name": "Msiexec",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.008": {
+      "name": "Odbcconf",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.009": {
+      "name": "Regsvcs/Regasm",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.010": {
+      "name": "Regsvr32",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.011": {
+      "name": "Rundll32",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.012": {
+      "name": "Verclsid",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.013": {
+      "name": "Mavinject",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.014": {
+      "name": "MMC",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1218.015": {
+      "name": "Electron Applications",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1219": {
+      "name": "Remote Access Tools",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1219.001": {
+      "name": "IDE Tunneling",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1219.002": {
+      "name": "Remote Desktop Software",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1219.003": {
+      "name": "Remote Access Hardware",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1220": {
+      "name": "XSL Script Processing",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1221": {
+      "name": "Template Injection",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1222": {
+      "name": "File and Directory Permissions Modification",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1222.001": {
+      "name": "Windows Permissions",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1222.002": {
+      "name": "Linux and Mac Permissions",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1480": {
+      "name": "Execution Guardrails",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1480.001": {
+      "name": "Environmental Keying",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1480.002": {
+      "name": "Mutual Exclusion",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1482": {
+      "name": "Domain Trust Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1484": {
+      "name": "Domain or Tenant Policy Modification",
+      "tactics": [
+        "defense-impairment",
+        "privilege-escalation"
+      ]
+    },
+    "T1484.001": {
+      "name": "Group Policy Modification",
+      "tactics": [
+        "defense-impairment",
+        "privilege-escalation"
+      ]
+    },
+    "T1484.002": {
+      "name": "Trust Modification",
+      "tactics": [
+        "defense-impairment",
+        "privilege-escalation"
+      ]
+    },
+    "T1485": {
+      "name": "Data Destruction",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1485.001": {
+      "name": "Lifecycle-Triggered Deletion",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1486": {
+      "name": "Data Encrypted for Impact",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1489": {
+      "name": "Service Stop",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1490": {
+      "name": "Inhibit System Recovery",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1491": {
+      "name": "Defacement",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1491.001": {
+      "name": "Internal Defacement",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1491.002": {
+      "name": "External Defacement",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1495": {
+      "name": "Firmware Corruption",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1496": {
+      "name": "Resource Hijacking",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1496.001": {
+      "name": "Compute Hijacking",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1496.002": {
+      "name": "Bandwidth Hijacking",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1496.003": {
+      "name": "SMS Pumping",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1496.004": {
+      "name": "Cloud Service Hijacking",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1497": {
+      "name": "Virtualization/Sandbox Evasion",
+      "tactics": [
+        "discovery",
+        "stealth"
+      ]
+    },
+    "T1497.001": {
+      "name": "System Checks",
+      "tactics": [
+        "discovery",
+        "stealth"
+      ]
+    },
+    "T1497.002": {
+      "name": "User Activity Based Checks",
+      "tactics": [
+        "discovery",
+        "stealth"
+      ]
+    },
+    "T1497.003": {
+      "name": "Time Based Checks",
+      "tactics": [
+        "discovery",
+        "stealth"
+      ]
+    },
+    "T1498": {
+      "name": "Network Denial of Service",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1498.001": {
+      "name": "Direct Network Flood",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1498.002": {
+      "name": "Reflection Amplification",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1499": {
+      "name": "Endpoint Denial of Service",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1499.001": {
+      "name": "OS Exhaustion Flood",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1499.002": {
+      "name": "Service Exhaustion Flood",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1499.003": {
+      "name": "Application Exhaustion Flood",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1499.004": {
+      "name": "Application or System Exploitation",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1505": {
+      "name": "Server Software Component",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1505.001": {
+      "name": "SQL Stored Procedures",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1505.002": {
+      "name": "Transport Agent",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1505.003": {
+      "name": "Web Shell",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1505.004": {
+      "name": "IIS Components",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1505.005": {
+      "name": "Terminal Services DLL",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1505.006": {
+      "name": "vSphere Installation Bundles",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1518": {
+      "name": "Software Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1518.001": {
+      "name": "Security Software Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1518.002": {
+      "name": "Backup Software Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1525": {
+      "name": "Implant Internal Image",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1526": {
+      "name": "Cloud Service Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1528": {
+      "name": "Steal Application Access Token",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1529": {
+      "name": "System Shutdown/Reboot",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1530": {
+      "name": "Data from Cloud Storage",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1531": {
+      "name": "Account Access Removal",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1534": {
+      "name": "Internal Spearphishing",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1535": {
+      "name": "Unused/Unsupported Cloud Regions",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1537": {
+      "name": "Transfer Data to Cloud Account",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1538": {
+      "name": "Cloud Service Dashboard",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1539": {
+      "name": "Steal Web Session Cookie",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1542": {
+      "name": "Pre-OS Boot",
+      "tactics": [
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1542.001": {
+      "name": "System Firmware",
+      "tactics": [
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1542.002": {
+      "name": "Component Firmware",
+      "tactics": [
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1542.003": {
+      "name": "Bootkit",
+      "tactics": [
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1542.004": {
+      "name": "ROMMONkit",
+      "tactics": [
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1542.005": {
+      "name": "TFTP Boot",
+      "tactics": [
+        "persistence",
+        "stealth"
+      ]
+    },
+    "T1543": {
+      "name": "Create or Modify System Process",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1543.001": {
+      "name": "Launch Agent",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1543.002": {
+      "name": "Systemd Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1543.003": {
+      "name": "Windows Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1543.004": {
+      "name": "Launch Daemon",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1543.005": {
+      "name": "Container Service",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546": {
+      "name": "Event Triggered Execution",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.001": {
+      "name": "Change Default File Association",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.002": {
+      "name": "Screensaver",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.003": {
+      "name": "Windows Management Instrumentation Event Subscription",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.004": {
+      "name": "Unix Shell Configuration Modification",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.005": {
+      "name": "Trap",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.006": {
+      "name": "LC_LOAD_DYLIB Addition",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.007": {
+      "name": "Netsh Helper DLL",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.008": {
+      "name": "Accessibility Features",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.009": {
+      "name": "AppCert DLLs",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.010": {
+      "name": "AppInit DLLs",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.011": {
+      "name": "Application Shimming",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.012": {
+      "name": "Image File Execution Options Injection",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.013": {
+      "name": "PowerShell Profile",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.014": {
+      "name": "Emond",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.015": {
+      "name": "Component Object Model Hijacking",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.016": {
+      "name": "Installer Packages",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.017": {
+      "name": "Udev Rules",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1546.018": {
+      "name": "Python Startup Hooks",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547": {
+      "name": "Boot or Logon Autostart Execution",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.001": {
+      "name": "Registry Run Keys / Startup Folder",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.002": {
+      "name": "Authentication Package",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.003": {
+      "name": "Time Providers",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.004": {
+      "name": "Winlogon Helper DLL",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.005": {
+      "name": "Security Support Provider",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.006": {
+      "name": "Kernel Modules and Extensions",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.007": {
+      "name": "Re-opened Applications",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.008": {
+      "name": "LSASS Driver",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.009": {
+      "name": "Shortcut Modification",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.010": {
+      "name": "Port Monitors",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.012": {
+      "name": "Print Processors",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.013": {
+      "name": "XDG Autostart Entries",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.014": {
+      "name": "Active Setup",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1547.015": {
+      "name": "Login Items",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ]
+    },
+    "T1548": {
+      "name": "Abuse Elevation Control Mechanism",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1548.001": {
+      "name": "Setuid and Setgid",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1548.002": {
+      "name": "Bypass User Account Control",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1548.003": {
+      "name": "Sudo and Sudo Caching",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1548.004": {
+      "name": "Elevated Execution with Prompt",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1548.005": {
+      "name": "Temporary Elevated Cloud Access",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1548.006": {
+      "name": "TCC Manipulation",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1550": {
+      "name": "Use Alternate Authentication Material",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1550.001": {
+      "name": "Application Access Token",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1550.002": {
+      "name": "Pass the Hash",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1550.003": {
+      "name": "Pass the Ticket",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1550.004": {
+      "name": "Web Session Cookie",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1552": {
+      "name": "Unsecured Credentials",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.001": {
+      "name": "Credentials In Files",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.002": {
+      "name": "Credentials in Registry",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.003": {
+      "name": "Shell History",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.004": {
+      "name": "Private Keys",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.005": {
+      "name": "Cloud Instance Metadata API",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.006": {
+      "name": "Group Policy Preferences",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.007": {
+      "name": "Container API",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1552.008": {
+      "name": "Chat Messages",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1553": {
+      "name": "Subvert Trust Controls",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1553.001": {
+      "name": "Gatekeeper Bypass",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1553.002": {
+      "name": "Code Signing",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1553.003": {
+      "name": "SIP and Trust Provider Hijacking",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1553.004": {
+      "name": "Install Root Certificate",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1553.005": {
+      "name": "Mark-of-the-Web Bypass",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1553.006": {
+      "name": "Code Signing Policy Modification",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1554": {
+      "name": "Compromise Host Software Binary",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1555": {
+      "name": "Credentials from Password Stores",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1555.001": {
+      "name": "Keychain",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1555.002": {
+      "name": "Securityd Memory",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1555.003": {
+      "name": "Credentials from Web Browsers",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1555.004": {
+      "name": "Windows Credential Manager",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1555.005": {
+      "name": "Password Managers",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1555.006": {
+      "name": "Cloud Secrets Management Stores",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1556": {
+      "name": "Modify Authentication Process",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.001": {
+      "name": "Domain Controller Authentication",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.002": {
+      "name": "Password Filter DLL",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.003": {
+      "name": "Pluggable Authentication Modules",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.004": {
+      "name": "Network Device Authentication",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.005": {
+      "name": "Reversible Encryption",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.006": {
+      "name": "Multi-Factor Authentication",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.007": {
+      "name": "Hybrid Identity",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.008": {
+      "name": "Network Provider DLL",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1556.009": {
+      "name": "Conditional Access Policies",
+      "tactics": [
+        "credential-access",
+        "defense-impairment",
+        "persistence"
+      ]
+    },
+    "T1557": {
+      "name": "Adversary-in-the-Middle",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1557.001": {
+      "name": "Name Resolution Poisoning and SMB Relay",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1557.002": {
+      "name": "ARP Cache Poisoning",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1557.003": {
+      "name": "DHCP Spoofing",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1557.004": {
+      "name": "Evil Twin",
+      "tactics": [
+        "collection",
+        "credential-access"
+      ]
+    },
+    "T1558": {
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1558.001": {
+      "name": "Golden Ticket",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1558.002": {
+      "name": "Silver Ticket",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1558.003": {
+      "name": "Kerberoasting",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1558.004": {
+      "name": "AS-REP Roasting",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1558.005": {
+      "name": "Ccache Files",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1559": {
+      "name": "Inter-Process Communication",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1559.001": {
+      "name": "Component Object Model",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1559.002": {
+      "name": "Dynamic Data Exchange",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1559.003": {
+      "name": "XPC Services",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1560": {
+      "name": "Archive Collected Data",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1560.001": {
+      "name": "Archive via Utility",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1560.002": {
+      "name": "Archive via Library",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1560.003": {
+      "name": "Archive via Custom Method",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1561": {
+      "name": "Disk Wipe",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1561.001": {
+      "name": "Disk Content Wipe",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1561.002": {
+      "name": "Disk Structure Wipe",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1563": {
+      "name": "Remote Service Session Hijacking",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1563.001": {
+      "name": "SSH Hijacking",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1563.002": {
+      "name": "RDP Hijacking",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1564": {
+      "name": "Hide Artifacts",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.001": {
+      "name": "Hidden Files and Directories",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.002": {
+      "name": "Hidden Users",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.003": {
+      "name": "Hidden Window",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.004": {
+      "name": "NTFS File Attributes",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.005": {
+      "name": "Hidden File System",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.006": {
+      "name": "Run Virtual Instance",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.007": {
+      "name": "VBA Stomping",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.008": {
+      "name": "Email Hiding Rules",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.009": {
+      "name": "Resource Forking",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.010": {
+      "name": "Process Argument Spoofing",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.011": {
+      "name": "Ignore Process Interrupts",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.012": {
+      "name": "File/Path Exclusions",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.013": {
+      "name": "Bind Mounts",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1564.014": {
+      "name": "Extended Attributes",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1565": {
+      "name": "Data Manipulation",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1565.001": {
+      "name": "Stored Data Manipulation",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1565.002": {
+      "name": "Transmitted Data Manipulation",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1565.003": {
+      "name": "Runtime Data Manipulation",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1566": {
+      "name": "Phishing",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1566.001": {
+      "name": "Spearphishing Attachment",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1566.002": {
+      "name": "Spearphishing Link",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1566.003": {
+      "name": "Spearphishing via Service",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1566.004": {
+      "name": "Spearphishing Voice",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1567": {
+      "name": "Exfiltration Over Web Service",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1567.001": {
+      "name": "Exfiltration to Code Repository",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1567.002": {
+      "name": "Exfiltration to Cloud Storage",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1567.003": {
+      "name": "Exfiltration to Text Storage Sites",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1567.004": {
+      "name": "Exfiltration Over Webhook",
+      "tactics": [
+        "exfiltration"
+      ]
+    },
+    "T1568": {
+      "name": "Dynamic Resolution",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1568.001": {
+      "name": "Fast Flux DNS",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1568.002": {
+      "name": "Domain Generation Algorithms",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1568.003": {
+      "name": "DNS Calculation",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1569": {
+      "name": "System Services",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1569.001": {
+      "name": "Launchctl",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1569.002": {
+      "name": "Service Execution",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1569.003": {
+      "name": "Systemctl",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1570": {
+      "name": "Lateral Tool Transfer",
+      "tactics": [
+        "lateral-movement"
+      ]
+    },
+    "T1571": {
+      "name": "Non-Standard Port",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1572": {
+      "name": "Protocol Tunneling",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1573": {
+      "name": "Encrypted Channel",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1573.001": {
+      "name": "Symmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1573.002": {
+      "name": "Asymmetric Cryptography",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1574": {
+      "name": "Hijack Execution Flow",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.001": {
+      "name": "DLL",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.004": {
+      "name": "Dylib Hijacking",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.005": {
+      "name": "Executable Installer File Permissions Weakness",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.006": {
+      "name": "Dynamic Linker Hijacking",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.007": {
+      "name": "Path Interception by PATH Environment Variable",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.008": {
+      "name": "Path Interception by Search Order Hijacking",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.009": {
+      "name": "Path Interception by Unquoted Path",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.010": {
+      "name": "Services File Permissions Weakness",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.011": {
+      "name": "Services Registry Permissions Weakness",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.012": {
+      "name": "COR_PROFILER",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.013": {
+      "name": "KernelCallbackTable",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1574.014": {
+      "name": "AppDomainManager",
+      "tactics": [
+        "execution",
+        "stealth"
+      ]
+    },
+    "T1578": {
+      "name": "Modify Cloud Compute Infrastructure",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1578.001": {
+      "name": "Create Snapshot",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1578.002": {
+      "name": "Create Cloud Instance",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1578.003": {
+      "name": "Delete Cloud Instance",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1578.004": {
+      "name": "Revert Cloud Instance",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1578.005": {
+      "name": "Modify Cloud Compute Configurations",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1580": {
+      "name": "Cloud Infrastructure Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1583": {
+      "name": "Acquire Infrastructure",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.001": {
+      "name": "Domains",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.002": {
+      "name": "DNS Server",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.003": {
+      "name": "Virtual Private Server",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.004": {
+      "name": "Server",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.005": {
+      "name": "Botnet",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.006": {
+      "name": "Web Services",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.007": {
+      "name": "Serverless",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1583.008": {
+      "name": "Malvertising",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584": {
+      "name": "Compromise Infrastructure",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.001": {
+      "name": "Domains",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.002": {
+      "name": "DNS Server",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.003": {
+      "name": "Virtual Private Server",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.004": {
+      "name": "Server",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.005": {
+      "name": "Botnet",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.006": {
+      "name": "Web Services",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.007": {
+      "name": "Serverless",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1584.008": {
+      "name": "Network Devices",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1585": {
+      "name": "Establish Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1585.001": {
+      "name": "Social Media Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1585.002": {
+      "name": "Email Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1585.003": {
+      "name": "Cloud Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1586": {
+      "name": "Compromise Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1586.001": {
+      "name": "Social Media Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1586.002": {
+      "name": "Email Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1586.003": {
+      "name": "Cloud Accounts",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1587": {
+      "name": "Develop Capabilities",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1587.001": {
+      "name": "Malware",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1587.002": {
+      "name": "Code Signing Certificates",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1587.003": {
+      "name": "Digital Certificates",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1587.004": {
+      "name": "Exploits",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588": {
+      "name": "Obtain Capabilities",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588.001": {
+      "name": "Malware",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588.002": {
+      "name": "Tool",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588.003": {
+      "name": "Code Signing Certificates",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588.004": {
+      "name": "Digital Certificates",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588.005": {
+      "name": "Exploits",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588.006": {
+      "name": "Vulnerabilities",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1588.007": {
+      "name": "Artificial Intelligence",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1589": {
+      "name": "Gather Victim Identity Information",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1589.001": {
+      "name": "Credentials",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1589.002": {
+      "name": "Email Addresses",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1589.003": {
+      "name": "Employee Names",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1590": {
+      "name": "Gather Victim Network Information",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1590.001": {
+      "name": "Domain Properties",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1590.002": {
+      "name": "DNS",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1590.003": {
+      "name": "Network Trust Dependencies",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1590.004": {
+      "name": "Network Topology",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1590.005": {
+      "name": "IP Addresses",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1590.006": {
+      "name": "Network Security Appliances",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1591": {
+      "name": "Gather Victim Org Information",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1591.001": {
+      "name": "Determine Physical Locations",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1591.002": {
+      "name": "Business Relationships",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1591.003": {
+      "name": "Identify Business Tempo",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1591.004": {
+      "name": "Identify Roles",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1592": {
+      "name": "Gather Victim Host Information",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1592.001": {
+      "name": "Hardware",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1592.002": {
+      "name": "Software",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1592.003": {
+      "name": "Firmware",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1592.004": {
+      "name": "Client Configurations",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1593": {
+      "name": "Search Open Websites/Domains",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1593.001": {
+      "name": "Social Media",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1593.002": {
+      "name": "Search Engines",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1593.003": {
+      "name": "Code Repositories",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1594": {
+      "name": "Search Victim-Owned Websites",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1595": {
+      "name": "Active Scanning",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1595.001": {
+      "name": "Scanning IP Blocks",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1595.002": {
+      "name": "Vulnerability Scanning",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1595.003": {
+      "name": "Wordlist Scanning",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1596": {
+      "name": "Search Open Technical Databases",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1596.001": {
+      "name": "DNS/Passive DNS",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1596.002": {
+      "name": "WHOIS",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1596.003": {
+      "name": "Digital Certificates",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1596.004": {
+      "name": "CDNs",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1596.005": {
+      "name": "Scan Databases",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1597": {
+      "name": "Search Closed Sources",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1597.001": {
+      "name": "Threat Intel Vendors",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1597.002": {
+      "name": "Purchase Technical Data",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1598": {
+      "name": "Phishing for Information",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1598.001": {
+      "name": "Spearphishing Service",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1598.002": {
+      "name": "Spearphishing Attachment",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1598.003": {
+      "name": "Spearphishing Link",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1598.004": {
+      "name": "Spearphishing Voice",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1599": {
+      "name": "Network Boundary Bridging",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1599.001": {
+      "name": "Network Address Translation Traversal",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1600": {
+      "name": "Weaken Encryption",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1600.001": {
+      "name": "Reduce Key Space",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1600.002": {
+      "name": "Disable Crypto Hardware",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1601": {
+      "name": "Modify System Image",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1601.001": {
+      "name": "Patch System Image",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1601.002": {
+      "name": "Downgrade System Image",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1602": {
+      "name": "Data from Configuration Repository",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1602.001": {
+      "name": "SNMP (MIB Dump)",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1602.002": {
+      "name": "Network Device Configuration Dump",
+      "tactics": [
+        "collection"
+      ]
+    },
+    "T1606": {
+      "name": "Forge Web Credentials",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1606.001": {
+      "name": "Web Cookies",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1606.002": {
+      "name": "SAML Tokens",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1608": {
+      "name": "Stage Capabilities",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1608.001": {
+      "name": "Upload Malware",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1608.002": {
+      "name": "Upload Tool",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1608.003": {
+      "name": "Install Digital Certificate",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1608.004": {
+      "name": "Drive-by Target",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1608.005": {
+      "name": "Link Target",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1608.006": {
+      "name": "SEO Poisoning",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1608.007": {
+      "name": "AI Result Poisoning",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1609": {
+      "name": "Container Administration Command",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1610": {
+      "name": "Deploy Container",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1611": {
+      "name": "Escape to Host",
+      "tactics": [
+        "privilege-escalation"
+      ]
+    },
+    "T1612": {
+      "name": "Build Image on Host",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1613": {
+      "name": "Container and Resource Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1614": {
+      "name": "System Location Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1614.001": {
+      "name": "System Language Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1615": {
+      "name": "Group Policy Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1619": {
+      "name": "Cloud Storage Object Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1620": {
+      "name": "Reflective Code Loading",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1621": {
+      "name": "Multi-Factor Authentication Request Generation",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1622": {
+      "name": "Debugger Evasion",
+      "tactics": [
+        "discovery",
+        "stealth"
+      ]
+    },
+    "T1647": {
+      "name": "Plist File Modification",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1648": {
+      "name": "Serverless Execution",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1649": {
+      "name": "Steal or Forge Authentication Certificates",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1650": {
+      "name": "Acquire Access",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1651": {
+      "name": "Cloud Administration Command",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1652": {
+      "name": "Device Driver Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1653": {
+      "name": "Power Settings",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1654": {
+      "name": "Log Enumeration",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1657": {
+      "name": "Financial Theft",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1659": {
+      "name": "Content Injection",
+      "tactics": [
+        "command-and-control",
+        "initial-access"
+      ]
+    },
+    "T1665": {
+      "name": "Hide Infrastructure",
+      "tactics": [
+        "command-and-control"
+      ]
+    },
+    "T1666": {
+      "name": "Modify Cloud Resource Hierarchy",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1667": {
+      "name": "Email Bombing",
+      "tactics": [
+        "impact"
+      ]
+    },
+    "T1668": {
+      "name": "Exclusive Control",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1669": {
+      "name": "Wi-Fi Networks",
+      "tactics": [
+        "initial-access"
+      ]
+    },
+    "T1671": {
+      "name": "Cloud Application Integration",
+      "tactics": [
+        "persistence"
+      ]
+    },
+    "T1673": {
+      "name": "Virtual Machine Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1674": {
+      "name": "Input Injection",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1675": {
+      "name": "ESXi Administration Command",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1677": {
+      "name": "Poisoned Pipeline Execution",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1678": {
+      "name": "Delay Execution",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1679": {
+      "name": "Selective Exclusion",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1680": {
+      "name": "Local Storage Discovery",
+      "tactics": [
+        "discovery"
+      ]
+    },
+    "T1681": {
+      "name": "Search Threat Vendor Data",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1682": {
+      "name": "Query Public AI Services",
+      "tactics": [
+        "reconnaissance"
+      ]
+    },
+    "T1683": {
+      "name": "Generate Content",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1683.001": {
+      "name": "Written Content",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1683.002": {
+      "name": "Audio-Visual Content",
+      "tactics": [
+        "resource-development"
+      ]
+    },
+    "T1684": {
+      "name": "Social Engineering",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1684.001": {
+      "name": "Impersonation",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1684.002": {
+      "name": "Email Spoofing",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1685": {
+      "name": "Disable or Modify Tools",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1685.001": {
+      "name": "Disable or Modify Windows Event Log",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1685.002": {
+      "name": "Disable or Modify Cloud Log",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1685.003": {
+      "name": "Modify or Spoof Tool UI",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1685.004": {
+      "name": "Disable or Modify Linux Audit System Log",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1685.005": {
+      "name": "Clear Windows Event Logs",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1685.006": {
+      "name": "Clear Linux or Mac System Logs",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1685.007": {
+      "name": "Impair Autonomous Defenses",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1686": {
+      "name": "Disable or Modify System Firewall",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1686.001": {
+      "name": "Cloud Firewall",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1686.002": {
+      "name": "Network Device Firewall",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1686.003": {
+      "name": "Windows Host Firewall",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1687": {
+      "name": "Exploitation for Defense Impairment",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1688": {
+      "name": "Safe Mode Boot",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1689": {
+      "name": "Downgrade Attack",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1690": {
+      "name": "Prevent Command History Logging",
+      "tactics": [
+        "defense-impairment"
+      ]
+    },
+    "T1696": {
+      "name": "Anti-Automation Evasion",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1696.001": {
+      "name": "Automate CAPTCHA Completion",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1696.002": {
+      "name": "Avoid CAPTCHA",
+      "tactics": [
+        "stealth"
+      ]
+    },
+    "T1697": {
+      "name": "Steal Application Specific Passwords",
+      "tactics": [
+        "credential-access"
+      ]
+    },
+    "T1698": {
+      "name": "Indirect Prompt Injection",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1699": {
+      "name": "Direct Prompt Injection",
+      "tactics": [
+        "execution"
+      ]
+    },
+    "T1700": {
+      "name": "AI-Enabled Exfiltration",
+      "tactics": [
+        "exfiltration"
+      ]
+    }
+  }
+}
