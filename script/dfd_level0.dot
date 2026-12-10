@@ -1,0 +1,20 @@
+digraph Context {
+  graph [rankdir=LR, bgcolor=white, pad=0.25, nodesep=0.55, ranksep=0.8,
+         fontname="DejaVu Sans", fontsize=18, labelloc=t,
+         label="Level 0 | ACME Retail system context"];
+  node [fontname="DejaVu Sans", fontsize=11, style=filled, color="#516581"];
+  edge [fontname="DejaVu Sans", fontsize=10, color="#435675"];
+  {rank=same; customer; partner; employee}
+  customer [shape=box, fillcolor="#fff0d6", label="Customer"];
+  partner [shape=box, fillcolor="#fff0d6", label="Business partner"];
+  employee [shape=box, fillcolor="#fff0d6", label="Remote employee"];
+  subgraph cluster_company {
+    label="ACME Retail trust boundary";
+    style="rounded,dashed";
+    color="#8294aa";
+    system [shape=ellipse, fillcolor="#e8f1ff", label="0  ACME Retail\nnetworked services"];
+  }
+  customer -> system [label="F1  Orders (HTTPS)"];
+  partner -> system [label="F8  Partner files (FTP)"];
+  employee -> system [label="F9  VPN session (HTTPS)"];
+}
