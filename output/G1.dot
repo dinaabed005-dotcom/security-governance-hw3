@@ -1,0 +1,16 @@
+digraph evidence {
+rankdir=TB;
+graph [bgcolor="white", pad=0.25, nodesep=0.36, ranksep=0.6, labelloc="t", fontname="DejaVu Sans", fontsize=18, label="G1 | Clienti"];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fillcolor="#f1f5fb", color="#7086a1", fontsize=12, margin="0.16,0.12"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#24547e", fontcolor="#284664"];
+H17 [label="H17 | app-server\nSorgente del collegamento"];
+H18 [label="H18 | backup\nSorgente del collegamento"];
+access [label="MySQL su H20\nRaggiungibile nel modello", fillcolor="#e2f2eb", color="#45765c"];
+rights [fillcolor="#fff1db", color="#a46620", label=<Identità del DB applicativo censita<BR/>Diritti sui dati cliente da confermare<BR/><FONT COLOR="#000000"><B><U>non verificato</U></B></FONT>>];
+access -> rights [style=dashed, color="#a46620", label="Evidenza da confermare"];
+H17 -> access [label="F3 | MySQL · 3306"];
+gap_1 [fillcolor="#fff1db", color="#a46620", label=<SSH su H20<BR/>Listener assente dall’inventario<BR/><FONT COLOR="#000000"><B><U>non verificato</U></B></FONT>>];
+H18 -> gap_1 [style=dashed, color="#a46620", label="F5 | SSH · 22"];
+goal [fillcolor="#e8eef9", color="#637995", label=<Obiettivo su H20<BR/>Privilegio richiesto: root<BR/><FONT COLOR="#000000"><B><U>non verificato</U></B></FONT>>];
+{ rank=same; rights; goal; }
+}

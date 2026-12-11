@@ -1,0 +1,13 @@
+digraph evidence {
+rankdir=TB;
+graph [bgcolor="white", pad=0.25, nodesep=0.36, ranksep=0.6, labelloc="t", fontname="DejaVu Sans", fontsize=18, label="G2 | H03 verso H13"];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fillcolor="#f1f5fb", color="#7086a1", fontsize=12, margin="0.16,0.12"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#24547e", fontcolor="#284664"];
+H03 [label="H03 | mail-gw\nSorgente del collegamento"];
+access [label="LDAP su H13\nRaggiungibile nel modello", fillcolor="#e2f2eb", color="#45765c"];
+rights [fillcolor="#fff1db", color="#a46620", label=<Identità di servizio su H13<BR/>Account e permessi da confermare<BR/><FONT COLOR="#000000"><B><U>non verificato</U></B></FONT>>];
+access -> rights [style=dashed, color="#a46620", label="Evidenza da confermare"];
+H03 -> access [label="LDAP · 389"];
+goal [fillcolor="#e8eef9", color="#637995", label=<Obiettivo su H13<BR/>Privilegio richiesto: root<BR/><FONT COLOR="#000000"><B><U>non verificato</U></B></FONT>>];
+{ rank=same; rights; goal; }
+}
